@@ -9,8 +9,8 @@ sentences, and refuses when the documents do not answer.** On a new in-house set
 the expected fact for 16/17 and the app refused 7/8 unanswerable questions; plain dense RAG contained the fact 17/17
 but refused none. The opt-in language model showed no significant accuracy difference from the extractive mode: on
 100 ObliQA test questions a judge rated 65 of its answers correct against 60 (12 questions correct only with the
-model, 7 only extractive, McNemar p = 0.36), but rated 7 of its answers incorrect against 2, and 7 of its 87 answers
-contained a number not in the quoted passages. On the bundled sets 3 and 4 the two modes were level (18 vs 17/20 and
+model, 7 only extractive, McNemar p = 0.36), but rated 7 of its answers incorrect against 2, and 7 of its 87 answered questions (85 written answers; in 2 the model
+declined) contained a number not in the quoted passages. On the bundled sets 3 and 4 the two modes were level (18 vs 17/20 and
 19 vs 19/20, measured with the round-2 quote selection). On the free 2-vCPU CPU the model answered 29 tuned questions
 in a median 9.9 s (max 20.8 s), and 9 of them fell back to the passage-based answer because it returned only a passage
 number. Retrieval on ObliQA (Recall@10 79.0%) is within the published range; the refusal rule does not transfer well
@@ -20,7 +20,7 @@ Ask a question about the bundled sample documents (an AML policy, a GDPR complia
 and public summaries of HIPAA, CCPA/CPRA and PCI DSS) and get an answer with cited passages. By default the answer
 quotes the best-matching sentences verbatim. `Qwen/Qwen2.5-1.5B-Instruct` can write the answer instead (opt-in
 checkbox). It is not the default because, in the measurements below, it gave no significant accuracy gain over the
-quoted answer, 7 of its 87 ObliQA answers contained a number not in the quoted passages, and 9 of 29 answers on the free
+quoted answer, 7 of its 87 answered ObliQA questions (85 written answers; 2 were the model declining) contained a number not in the quoted passages, and 9 of 29 answers on the free
 CPU fell back to the quoted answer; the extractive answer was made the default after these results. The in-app "How it works &
 measured evaluation" panel shows the same generated tables as this README.
 
@@ -223,10 +223,10 @@ The app's own threshold is not changed by this fit.
   threshold refitted on dev reaches 76.8%. The app keeps 0.92.
 - In language-model mode the model often answers with only a passage number such as "[3]"; the app then shows the
   passage-based answer (9 of 29 measured CPU answers, 11 of 87 ObliQA answers).
-- Language-model answers can contain numbers that are not in the quoted passages (7 of 87 on ObliQA); the app lists
+- Language-model answers can contain numbers that are not in the quoted passages (7 of the 87 answered ObliQA questions; 85 were written answers and 2 were the model declining); the app lists
   them as unverified.
 - The round-3 quote selection (five candidates, repeats dropped) fixed repeated fragments (17/241 answers to 0/241)
-  and the HIPAA sample question, which had quoted the Secretary and media rules instead of the rule for individuals. It gained
+  and made the HIPAA sample question lead with the rule for individuals; the answer still quotes two further sentences from the Secretary and media notification rules after it. The selection gained
   on the tuned sets and on set 5 (15 to 16 of 17) but lost 2 answers on set 4 (19 to 17 of 20), which had been scored
   in an earlier round; keeping the earlier lead quote (the final rule) did not recover them, and no further rule was
   tried on set 4. See the quote-selection table.

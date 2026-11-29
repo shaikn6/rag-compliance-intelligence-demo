@@ -118,7 +118,7 @@ with gr.Blocks(title="RAG Compliance Intelligence", theme=gr.themes.Soft()) as d
     gr.Markdown(
         "# ⚖️ RAG Compliance Intelligence\n"
         "Ask questions across **AML, GDPR, SOX, HIPAA, CCPA, and PCI DSS** compliance documents — "
-        "answers come with cited sources. FAISS + sentence-transformers, no API key. By default the answer quotes the best-matching sentences verbatim. A small local language model (Qwen2.5-1.5B) can write the answer instead (opt-in checkbox); it is not the default because in the measurements it was not more accurate than the quoted answer, 7 of its 87 ObliQA answers contained a number not in the passages, and 9 of 29 answers on the free CPU fell back to the quoted answer. Check the cited sources.  \n"
+        "answers come with cited sources. FAISS + sentence-transformers, no API key. By default the answer quotes the best-matching sentences verbatim. A small local language model (Qwen2.5-1.5B) can write the answer instead (opt-in checkbox); it is not the default because in the measurements it was not more accurate than the quoted answer, 7 of its 87 answered ObliQA questions (85 written answers, 2 refusals) contained a number not in the passages, and 9 of 29 answers on the free CPU fell back to the quoted answer. Check the cited sources.  \n"
         f"*{INDEXED} document chunks indexed · "
         "source in the Files tab*"
     )
