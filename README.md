@@ -235,6 +235,7 @@ The app's own threshold is not changed by this fit.
 - "Expected section cited" reads the citation markers, which name the top-level SECTION only, so a quote from the
   wrong subsection of the right section still counts as cited.
 - The name check reads capital letters. In a question typed in Title Case it only looks at acronyms.
+- One citation is listed per source section; every passage a quote came from is marked in the retrieved-passages list.
 - Fast mode quotes sentences; it does not reason over them.
 - The language model can still misread a passage. Check the cited sources.
 

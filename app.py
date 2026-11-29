@@ -95,7 +95,7 @@ def answer(question: str, use_llm: bool):
     sources = ""
     for c in r.citations:
         sources += f"- **{c.marker}** — {c.excerpt[:180].strip()}…\n"
-    quoted = {c.chunk_id for c in r.citations if c.chunk_id} if not r.abstained else set()
+    quoted = set(r.quoted_chunk_ids) if not r.abstained else set()
     scores = ""
     for res in r.retrieval_results[:5]:
         bar = "█" * max(1, round(res.score * 20))

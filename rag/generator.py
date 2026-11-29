@@ -39,6 +39,7 @@ class GeneratedAnswer:
     confidence: float = 0.0
     fallback_reason: Optional[str] = None
     unverified: List[str] = field(default_factory=list)
+    quoted_chunk_ids: List[str] = field(default_factory=list)
 
 
 def _make_citation_marker(source_doc: str, section: str) -> str:
@@ -201,5 +202,6 @@ class MockGenerator:
             question=question,
             answer=answer_text,
             citations=citations,
+            quoted_chunk_ids=list(dict.fromkeys(res.chunk.chunk_id for _, res, _, _ in grounding)),
             confidence=round(confidence, 4),
         )
