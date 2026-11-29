@@ -37,6 +37,10 @@ class QueryResponse:
     latency_ms: float
     retrieval_results: List[RetrievalResult] = field(default_factory=list)
     abstained: bool = False
+    answerability: Optional[float] = None
+    best_similarity: float = 0.0
+    fallback_reason: Optional[str] = None
+    unverified: List[str] = field(default_factory=list)
 
     def __repr__(self) -> str:  # pragma: no cover
         return (
@@ -52,7 +56,7 @@ class RAGPipeline:
     generation.  Accepts optional pre-built component instances for testing.
     """
 
-    DEFAULT_MODEL = "all-MiniLM-L6-v2"
+    DEFAULT_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
     DEFAULT_TOP_K = 5
     # Answer only when the estimated chance that the documents answer the question is
     # at least ANSWERABLE_THRESHOLD. Logistic fit, on the dev questions (tests/eval_set.py
@@ -126,9 +130,12 @@ class RAGPipeline:
     # Querying
     # ------------------------------------------------------------------
 
-    def query(self, question: str) -> QueryResponse:
+    def query(self, question: str, *, force_answer: bool = False) -> QueryResponse:
         """
         Answer *question* using the indexed documents.
+
+        Evaluation can set *force_answer* to return the answer even if the
+        refusal rules would withhold it. Name-check failures leave the score unset.
 
         Returns
         -------
@@ -142,6 +149,7 @@ class RAGPipeline:
         # A question about a name or acronym the documents never use (HIPAA, FINRA)
         # cannot be answered from them, however similar the wording looks.
         unknown = self._retriever.unknown_terms(question)
+        p = None
         reason = ""
         if unknown:
             reason = f"they never mention {', '.join(unknown)}"
@@ -152,7 +160,7 @@ class RAGPipeline:
                     f"no passage answers the question closely enough (answerability "
                     f"{p:.2f}, below the {self.ANSWERABLE_THRESHOLD:.2f} threshold)"
                 )
-        if reason:
+        if reason and not force_answer:
             return QueryResponse(
                 question=question,
                 answer=f"{self.NOT_FOUND}: {reason}. No answer is given.",
@@ -161,6 +169,8 @@ class RAGPipeline:
                 latency_ms=round((time.perf_counter() - t0) * 1000.0, 2),
                 retrieval_results=retrieval_results,
                 abstained=True,
+                answerability=p,
+                best_similarity=best,
             )
         generated: GeneratedAnswer = self._generator.generate(question, retrieval_results)
 
@@ -173,6 +183,10 @@ class RAGPipeline:
             confidence=generated.confidence,
             latency_ms=round(latency_ms, 2),
             retrieval_results=retrieval_results,
+            answerability=p,
+            best_similarity=best,
+            fallback_reason=generated.fallback_reason,
+            unverified=generated.unverified,
         )
 
     @classmethod

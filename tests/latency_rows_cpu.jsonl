@@ -1,0 +1,30 @@
+{"q": "How many days does a firm have to file a SAR with FinCEN?", "abstained": false, "fallback_reason": null, "latency_s": 12.88}
+{"q": "What is the CTR threshold?", "abstained": false, "fallback_reason": null, "latency_s": 11.36}
+{"q": "How many days to file a CTR?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 6.49}
+{"q": "What ownership percentage triggers beneficial ownership identification?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 6.95}
+{"q": "How quickly must a blocked transaction be reported to OFAC?", "abstained": false, "fallback_reason": null, "latency_s": 15.04}
+{"q": "How quickly must an internal SAR be completed after discovery?", "abstained": false, "fallback_reason": null, "latency_s": 9.81}
+{"q": "How soon after hire must new employees complete AML training?", "abstained": false, "fallback_reason": null, "latency_s": 8.59}
+{"q": "How quickly must access be revoked for terminated employees under SOX ITGC?", "abstained": false, "fallback_reason": null, "latency_s": 9.93}
+{"q": "Which SOX section requires CEO and CFO certification?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 7.76}
+{"q": "Which SOX section covers auditor attestation of internal controls?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 7.64}
+{"q": "How quickly must a breach be escalated to the DPO?", "abstained": false, "fallback_reason": null, "latency_s": 15.35}
+{"q": "How long does the organization have to notify the supervisory authority of a breach?", "abstained": false, "fallback_reason": null, "latency_s": 13.38}
+{"q": "How long to respond to a data subject access request?", "abstained": false, "fallback_reason": null, "latency_s": 12.84}
+{"q": "Which GDPR article covers the right to erasure?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 7.3}
+{"q": "Which federal laws does the AML policy implement?", "abstained": false, "fallback_reason": null, "latency_s": 12.26}
+{"q": "Who does the AML policy apply to?", "abstained": false, "fallback_reason": null, "latency_s": 13.88}
+{"q": "What identification number must be collected from a new customer?", "abstained": true, "fallback_reason": null, "latency_s": 1.73}
+{"q": "Which customers require enhanced due diligence?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 6.71}
+{"q": "How often are EDD customers reviewed?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 7.09}
+{"q": "Since when has the Beneficial Ownership Rule been in effect?", "abstained": false, "fallback_reason": null, "latency_s": 10.09}
+{"q": "Which FinCEN form is used for a currency transaction report?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 5.65}
+{"q": "What is the dollar threshold for filing a SAR?", "abstained": false, "fallback_reason": null, "latency_s": 9.99}
+{"q": "Can employees tell a customer that a SAR has been filed about them?", "abstained": false, "fallback_reason": null, "latency_s": 5.95}
+{"q": "Which sanctions list must customers be screened against?", "abstained": false, "fallback_reason": "returned only a passage number", "latency_s": 5.49}
+{"q": "What happens to a transaction that matches a sanctions list?", "abstained": false, "fallback_reason": null, "latency_s": 12.11}
+{"q": "How often must employees take AML training?", "abstained": false, "fallback_reason": null, "latency_s": 7.52}
+{"q": "How long must AML records be kept?", "abstained": false, "fallback_reason": null, "latency_s": 11.28}
+{"q": "Who does the BSA/AML Officer report to?", "abstained": false, "fallback_reason": null, "latency_s": 12.2}
+{"q": "How often is the AML program independently audited?", "abstained": false, "fallback_reason": null, "latency_s": 9.79}
+{"q": "How often does the BSA officer report to the board?", "abstained": false, "fallback_reason": null, "latency_s": 20.78}

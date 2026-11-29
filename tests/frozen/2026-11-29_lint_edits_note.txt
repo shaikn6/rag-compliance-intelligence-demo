@@ -1,0 +1,6 @@
+Date: 2026-11-29. Lint-only edits so the code passes the original strict lint rules (E4, E7, E9, F) of the GitHub mirror.
+No behaviour change is intended: renamed variables (l -> lab/ln), lambdas written as def, imports moved or split, one noqa comment, one unused import removed.
+Earlier freeze files are not edited; hashes in them describe the files at freeze time. Current manifests, where the repo has them, were updated.
+The Space's tests were re-run after these edits on the Space's pinned library versions.
+Files changed: rag/vector_store.py (imports moved to the top), report.py (f-string without placeholders), tests/evaluate_obliqa.py (lambda to def).
+requirements.txt was removed from current_code.sha256.txt because the GitHub mirror deliberately pins different library versions; requirements.lock stays in the manifest.

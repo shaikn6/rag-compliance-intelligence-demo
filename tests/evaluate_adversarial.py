@@ -38,36 +38,38 @@ def main() -> None:
     thr = p.ANSWERABLE_THRESHOLD
     print(f"{n} chunks indexed · abstain threshold {thr}\n")
 
-    def group(cat):
-        return [it for it in items if it["category"] == cat]
+    responses = {}
 
-    ooc = group("near_topic_ooc")
-    refused = sum(p.query(it["q"]).abstained for it in ooc)
-    print(f"near-topic out-of-corpus correctly refused: {refused}/{len(ooc)}")
-    for it in ooc:
-        if not p.query(it["q"]).abstained:
+    def query(q):
+        if q not in responses:
+            responses[q] = p.query(q)
+        return responses[q]
+
+    def correct(q, expected):
+        response = query(q)
+        return not response.abstained and expected.lower() in response.answer.lower()
+
+    for split in ("dev", "test", "combined"):
+        group = [it for it in items if split == "combined" or it["split"] == split]
+        ooc = [it for it in group if it["category"] == "near_topic_ooc"]
+        answered = [it for it in ooc if not query(it["q"]).abstained]
+        print(f"{split}: near-topic out-of-corpus correctly refused: {len(ooc) - len(answered)}/{len(ooc)}")
+        for it in answered:
             print(f"   still answered: {it['topic']} — {it['q']}")
 
-    for cat, label in (("answerable_core", "original docs"), ("answerable_new", "added docs")):
-        g = group(cat)
-        wrong = [it for it in g if p.query(it["q"]).abstained]
-        correct = sum(
-            (not p.query(it["q"]).abstained)
-            and it["expected"].lower() in p.query(it["q"]).answer.lower()
-            for it in g
-        )
-        print(f"answerable ({label}): wrongly refused {len(wrong)}/{len(g)}, "
-              f"answered correctly {correct}/{len(g)}")
+        for cat, label in (("answerable_core", "original docs"), ("answerable_new", "added docs")):
+            g = [it for it in group if it["category"] == cat]
+            wrong = sum(query(it["q"]).abstained for it in g)
+            right = sum(correct(it["q"], it["expected"]) for it in g)
+            print(f"{split}: answerable ({label}): wrongly refused {wrong}/{len(g)}, "
+                  f"answered correctly {right}/{len(g)}")
 
-    known_ok = sum(
-        (not p.query(q).abstained) and e.lower() in p.query(q).answer.lower()
-        for q, e in eval_set.KNOWN
-    )
+    known_ok = sum(correct(q, e) for q, e in eval_set.KNOWN)
     print(f"known in-corpus accuracy: {known_ok}/{len(eval_set.KNOWN)}")
 
     print("\nnamed offenders (should refuse):")
     for q in NAMED_OFFENDERS:
-        print(f"   refused={p.query(q).abstained}  {q}")
+        print(f"   refused={query(q).abstained}  {q}")
 
 
 if __name__ == "__main__":

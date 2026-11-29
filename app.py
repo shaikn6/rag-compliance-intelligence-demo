@@ -12,14 +12,15 @@ from pathlib import Path
 import gradio as gr
 
 sys.path.insert(0, str(Path(__file__).parent))
-from rag.llm_generator import LLMGenerator
+import report
+from rag.llm_generator import LLMGenerator, REQUEST_BUDGET_S
 from rag.pipeline import RAGPipeline
 
 # Build the index once at startup.
 PIPELINE = RAGPipeline()
 DOCS = Path(__file__).parent / "data" / "sample_docs"
 INDEXED = PIPELINE.index_directory(DOCS)
-PIPELINE.query("What is the CTR threshold?")  # loads the answerability reranker before the first visitor
+PIPELINE.query("What is the CTR threshold?")  # loads the cross-encoder before the first visitor
 # Second pipeline whose answers are written by a small language model, loaded in
 # the background from startup so the first request does not pay for the download.
 LLM = LLMGenerator()
@@ -41,6 +42,23 @@ SAMPLES = [
 ]
 
 
+def llm_checkbox_label() -> str:
+    results = report.load("llm_results.json") or {}
+    latency = results.get("latency_cpu", {})
+    detail = ""
+    if latency.get("n"):
+        fallback = latency["fallback"]
+        detail = (
+            f"Qwen2.5-1.5B on the free 2-vCPU CPU: median {latency['median']:g} s, up to {latency['max']:g} s "
+            f"in {latency['n']} measured answers to tuned questions, {fallback['k']} of which fell back to the passage-based "
+            f"answer; after {REQUEST_BUDGET_S:.0f} s, or "
+        )
+    return (
+        f"Opt in: write the answer with the language model instead ({detail}if the model cannot load, "
+        "the passage-based answer is shown). Left unchecked, the answer quotes the best passages."
+    )
+
+
 def answer(question: str, use_llm: bool):
     if not question or not question.strip():
         yield "Enter a question above.", "", ""
@@ -48,8 +66,7 @@ def answer(question: str, use_llm: bool):
     if use_llm and not LLM.ready:
         yield (
             "### Answer\n_Loading the language model (about 3 GB, downloaded after each restart). "
-            "The answer appears here when it is ready; if it takes too long, the passage-based "
-            "answer is shown instead._",
+            f"The passage-based answer is shown if the model is not ready within {REQUEST_BUDGET_S:.0f} seconds._",
             "",
             "",
         )
@@ -58,19 +75,34 @@ def answer(question: str, use_llm: bool):
     # Distinct source documents the answer is grounded in — the compliance regime(s).
     regimes = list(dict.fromkeys(c.source_doc for c in r.citations))
     grounded = f"  ·  **Grounded in:** {', '.join(regimes)}" if regimes else ""
+    if r.answerability is not None:
+        answerability = (
+            f"**Answerability score:** {r.answerability:.2f} "
+            f"(answers at {RAGPipeline.ANSWERABLE_THRESHOLD:.2f} or above)"
+        )
+    else:
+        answerability = "**Refused:** names the documents never use"
     meta = (
         f"**Answer engine:** {engine}  ·  "
-        f"**Retrieval similarity:** {r.confidence:.0%}  ·  "
+        f"{answerability}  ·  "
         f"**Latency:** {r.latency_ms:.0f} ms  ·  "
         f"**Citations:** {len(r.citations)}{grounded}"
     )
+    if use_llm and r.fallback_reason:
+        meta += f"  ·  **Fallback:** {r.fallback_reason}"
+    if use_llm and r.unverified:
+        meta += f"  ·  **Unverified numbers:** {', '.join(r.unverified)}"
     sources = ""
     for c in r.citations:
         sources += f"- **{c.marker}** — {c.excerpt[:180].strip()}…\n"
+    quoted = {c.chunk_id for c in r.citations if c.chunk_id} if not r.abstained else set()
     scores = ""
-    for res in (r.retrieval_results or [])[:5]:
+    for res in r.retrieval_results[:5]:
         bar = "█" * max(1, round(res.score * 20))
-        scores += f"`{res.score:.3f}` {bar}  {res.source_doc} §{res.section[:40]}\n"
+        start = res.chunk.start_section
+        section = start if start == res.section else f"{start[:30]} → {res.section[:30]}"
+        mark = " ← quoted in the answer" if res.chunk.chunk_id in quoted else ""
+        scores += f"- `{res.score:.3f}` {bar}  {res.source_doc} §{section}{mark}\n"
     body = f"### Answer\n{r.answer}\n\n{meta}"
     if r.abstained:
         src = "### Sources\n_No answer was given, so no passage is cited._"
@@ -78,15 +110,15 @@ def answer(question: str, use_llm: bool):
         src = f"### 📎 Cited sources — the answer is grounded in these passages\n{sources}"
     else:
         src = ""
-    sc = f"### Retrieval scores (semantic + keyword blend)\n{scores}" if scores else ""
+    sc = f"### Retrieved passages (ranked by the semantic + keyword blend)\n{scores}" if scores else ""
     yield body, src, sc
 
 
-with gr.Blocks(title="RAG Compliance Intelligence") as demo:
+with gr.Blocks(title="RAG Compliance Intelligence", theme=gr.themes.Soft()) as demo:
     gr.Markdown(
         "# ⚖️ RAG Compliance Intelligence\n"
         "Ask questions across **AML, GDPR, SOX, HIPAA, CCPA, and PCI DSS** compliance documents — "
-        "answers come with cited sources. FAISS + sentence-transformers, no API key. By default a small local language model (Qwen2.5-1.5B) writes the answer grounded in the retrieved passages, with a graceful fall back to fast passage extraction if the model cannot load; the model can be wrong, so check the cited sources.  \n"
+        "answers come with cited sources. FAISS + sentence-transformers, no API key. By default the answer quotes the best-matching sentences verbatim. A small local language model (Qwen2.5-1.5B) can write the answer instead (opt-in checkbox); it is not the default because in the measurements it was not more accurate than the quoted answer, 7 of its 87 ObliQA answers contained a number not in the passages, and 9 of 29 answers on the free CPU fell back to the quoted answer. Check the cited sources.  \n"
         f"*{INDEXED} document chunks indexed · "
         "source in the Files tab*"
     )
@@ -98,9 +130,8 @@ with gr.Blocks(title="RAG Compliance Intelligence") as demo:
         )
         btn = gr.Button("Ask", variant="primary", scale=1)
     use_llm = gr.Checkbox(
-        label="Write the answer with the language model (Qwen2.5-1.5B on the free CPU: about 15-17 seconds per answer when measured, and it falls back to the passage-based answer if the 3 GB model cannot load). "
-        "Uncheck for the fast keyword-based answer assembled from the best passages.",
-        value=True,
+        label=llm_checkbox_label(),
+        value=False,  # measured: no accuracy gain, invented numbers, frequent fallbacks
     )
     gr.Examples(SAMPLES, inputs=q, label="Sample questions")
     out = gr.Markdown()
@@ -113,29 +144,15 @@ with gr.Blocks(title="RAG Compliance Intelligence") as demo:
 
     with gr.Accordion("How it works & measured evaluation", open=False):
         gr.Markdown(
-            "**Retrieval stack:** sentence-transformers `all-MiniLM-L6-v2` embeddings in a FAISS "
-            "`IndexFlatIP`, blended with BM25 keyword scores, then re-ranked by the "
-            "`ms-marco-MiniLM-L-12-v2` cross-encoder.\n\n"
-            "**Abstention:** a logistic answerability estimate must reach **0.92** or the system "
-            "refuses rather than guess; questions naming terms the documents never use (e.g. FINRA) "
-            "are refused outright.\n\n"
-            "**Measured on the repo's own evaluation sets** (`tests/eval_set.py`, the frozen "
-            "`answerability_*.json`, and `tests/evaluate.py`):\n"
-            "| Metric | Result |\n|---|---|\n"
-            "| KNOWN compliance questions answered | **14 / 14** (100% recall) |\n"
-            "| Out-of-corpus / near-topic refused (frozen set 1) | **73 / 76** abstained |\n"
-            "| Out-of-corpus / near-topic refused (frozen set 2) | **60 / 60** abstained |\n"
-            "| Answerable wrongly refused (frozen set 1 / set 2) | **6 / 53  ·  12 / 57** |\n"
-            "| Answerable wrongly refused across all 212 eval questions | **24 / 212 (11%)** |\n\n"
-            "The **0.92** threshold is deliberately strict: raising it from an earlier 0.785 refuses "
-            "near-topic look-alikes (EU AMLA, Singapore PDPA) that are out of corpus, at the honest "
-            "cost of wrongly refusing more genuine questions — wrongly-refused rose from "
-            "**13/212 (6%) to 24/212 (11%)**. We prefer a clean refusal over a confident wrong answer.\n\n"
-            "**Limitations:** answers cover only the six bundled regimes (AML, GDPR, SOX, HIPAA, "
-            "CCPA, PCI DSS); anything outside them is refused by design. The language model can still "
-            "phrase things wrongly, so every number it writes is checked against the cited passages "
-            "and flagged if unverified — always read the cited sources."
+            "**Retrieval:** sentence-transformers `all-MiniLM-L6-v2` embeddings in a FAISS `IndexFlatIP`, blended 50/50 with BM25 keyword scores; passages are ranked by that blend. "
+            "The `ms-marco-MiniLM-L-12-v2` cross-encoder does not re-rank passages: it scores the question against the top sentences and passages for the refusal rule, and in fast mode it orders the candidate sentences for quotation (best first).\n\n"
+            "**Refusal:** a logistic answerability estimate must reach **0.92** or the app refuses rather than guess; questions naming terms the documents never use (e.g. FINRA) are refused outright.\n\n"
+            "**Measured on this Space's own question sets** (`python -m tests.evaluate`). "
+            "An answer counts as correct when it contains the expected fact after normalization. "
+            "The question sets were written from the same six documents.\n\n"
+            "**Limitations:** answers cover only the six bundled sample documents (AML, GDPR, SOX, HIPAA, CCPA, PCI DSS); this is not legal advice. The language model can phrase things wrongly; numbers it writes that are not in the cited passages are flagged. Always read the cited sources.\n\n"
+            + report.readme_block()
         )
 
 if __name__ == "__main__":
-    demo.launch(theme=gr.themes.Soft())
+    demo.launch()

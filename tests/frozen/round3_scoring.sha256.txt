@@ -1,0 +1,18 @@
+426a2b2def261fc2db95a79cfbdb4501b7a80e83c7475e7b8b743755c6b172c1  rag/__init__.py
+aa8ac8787bcad2154aa771bbeecef58e197ea5c1419f31455bdbffe4ad31d4e6  rag/document_loader.py
+85b4afe28c47ab165759f516e4a0279110bc0071bdac4ec95073588981f6a7a9  rag/generator.py
+453c7131d5e4ea75a2fbdcb0494940b6cd4cd2939ea5e64d4f79373d9acd3f24  rag/llm_generator.py
+3872dc83969d897cf1c1e63181c4252f97d7f392da851a6d78d35793ebfa0b50  rag/pipeline.py
+b9dd67399fcfe8de1af5f79fa80da4d6a23231ce3d87917425e99b19b089bc2f  rag/retriever.py
+6036482b0303dc92a2420c1d270d0207cb2ba6a82d877fe339f8189c761dbe2a  rag/vector_store.py
+7c6d8b97967191fa13e42ecf69b9383f5797cbce2b0f1823897be5a17b41eb26  tests/evaluate.py
+82d2bfae449afe1c8fe706e3aa740848ffba3b30af9e2df4923961e878b83cff  tests/evaluate_llm.py
+848af709477194e360063362f29f543d93104f1a6cfb3dcbdcd0c59301007760  tests/judge_answers.py
+0becd5edb74f45e8488794d86ce32d761aaea2642675c666b0a26ca17dbd05c6  tests/evaluate_obliqa.py
+545c260afa508d6c0d83fa8cdb5e3268b992787e0bb0cc132715f8b1634807e3  tests/fit_obliqa_refusal.py
+5847608e096cb6c52a53d36ceec9b98f2c09669d407c16b7bc3c701fef6c4728  requirements.txt
+2458c8a8ba56df5849a1889ad9c3a5c03464e6cfb9a0659abc173460f5cc55f8  tests/answerability_test5.json
+eae2aa032612a03aa73b6b351e7c49f56e4e773123c92ff0d768b886ad0f071b  rag/generator.py (round-2 version, used once for the round-2 column on the same questions)
+frozen_utc 2026-11-25T10:00:35Z
+status code for the single round-3 scoring pass: set 5 with both quote selections, the round-3 re-run of the bundled sets (tuned), and the report of stored set 3/4 answers (section cited)
+scratch_commit 9mark9/push10-scratch@08904ca459aa17c6f5b6da22325757e93aa9b299 2026-11-25T10:00:36Z (this file without this line, at rag-compliance-intelligence-demo/frozen/round3_scoring.sha256.txt)

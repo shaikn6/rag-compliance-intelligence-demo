@@ -1,0 +1,305 @@
+[
+ {
+  "q": "Within what time window does moving funds rapidly through multiple accounts count as a suspicious activity indicator?",
+  "answerable": true,
+  "expected": "24 hours",
+  "alternates": [],
+  "doc": "aml_policy",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Which kind of companies, besides customers with complex ownership structures, require enhanced due diligence?",
+  "answerable": true,
+  "expected": "shell companies",
+  "alternates": [],
+  "doc": "aml_policy",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Besides employees, who else must follow the AML policy?",
+  "answerable": true,
+  "expected": "contractors",
+  "alternates": [],
+  "doc": "aml_policy",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "How many consumers or households must a business buy, sell or share personal information about to be covered by the CCPA?",
+  "answerable": true,
+  "expected": "100,000",
+  "alternates": [],
+  "doc": "ccpa_privacy",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "How often must a business update its CCPA privacy policy?",
+  "answerable": true,
+  "expected": "12 months",
+  "alternates": [
+   "once a year",
+   "annually",
+   "every year"
+  ],
+  "doc": "ccpa_privacy",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What share of annual revenue from selling or sharing personal information brings a business under the CCPA?",
+  "answerable": true,
+  "expected": "50 percent",
+  "alternates": [
+   "50%"
+  ],
+  "doc": "ccpa_privacy",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "On what date did the CPRA amendments take effect?",
+  "answerable": true,
+  "expected": "January 1, 2023",
+  "alternates": [],
+  "doc": "ccpa_privacy",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What was the minimum password length in PCI DSS version 3.2.1?",
+  "answerable": true,
+  "expected": "7-character",
+  "alternates": [
+   "7 characters",
+   "seven characters"
+  ],
+  "doc": "pci_dss",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Which PCI DSS requirement restricts physical access to cardholder data?",
+  "answerable": true,
+  "expected": "Requirement 9",
+  "alternates": [],
+  "doc": "pci_dss",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "By what date did the future-dated PCI DSS v4.0 requirements become mandatory?",
+  "answerable": true,
+  "expected": "March 31, 2025",
+  "alternates": [],
+  "doc": "pci_dss",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Since PCI DSS is not a statute, through whom is it enforced?",
+  "answerable": true,
+  "expected": "payment brands",
+  "alternates": [],
+  "doc": "pci_dss",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Which office enforces HIPAA?",
+  "answerable": true,
+  "expected": "Office for Civil Rights",
+  "alternates": [
+   "OCR"
+  ],
+  "doc": "hipaa_privacy_security",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Who enforces HIPAA criminal penalties?",
+  "answerable": true,
+  "expected": "Department of Justice",
+  "alternates": [
+   "DOJ"
+  ],
+  "doc": "hipaa_privacy_security",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "For a breach affecting fewer than 500 individuals, how often does the covered entity notify the HHS Secretary?",
+  "answerable": true,
+  "expected": "annually",
+  "alternates": [
+   "once a year",
+   "every year",
+   "end of the calendar year"
+  ],
+  "doc": "hipaa_privacy_security",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Which technical safeguard logs users out of systems containing ePHI?",
+  "answerable": true,
+  "expected": "automatic logoff",
+  "alternates": [],
+  "doc": "hipaa_privacy_security",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Besides the European Union, residents of which area are covered by the GDPR framework?",
+  "answerable": true,
+  "expected": "European Economic Area",
+  "alternates": [
+   "EEA"
+  ],
+  "doc": "gdpr_compliance",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Who acts as the contact point for supervisory authorities and data subjects?",
+  "answerable": true,
+  "expected": "DPO",
+  "alternates": [
+   "Data Protection Officer"
+  ],
+  "doc": "gdpr_compliance",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Besides Sections 302 and 404, which SOX sections are listed as key provisions?",
+  "answerable": true,
+  "expected": "906",
+  "alternates": [],
+  "doc": "sox_controls",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What must every journal entry reference?",
+  "answerable": true,
+  "expected": "supporting documentation",
+  "alternates": [],
+  "doc": "sox_controls",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "In which quarter does current-year SOX control testing begin?",
+  "answerable": true,
+  "expected": "Q2",
+  "alternates": [
+   "second quarter"
+  ],
+  "doc": "sox_controls",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "How many days does a business have to cure a CCPA violation after receiving notice of it?",
+  "answerable": false,
+  "topic": "CCPA cure period",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What monthly fines can card brands impose on merchants that are not PCI DSS compliant?",
+  "answerable": false,
+  "topic": "PCI non-compliance fines",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What annual transaction volume makes a merchant PCI DSS Level 1?",
+  "answerable": false,
+  "topic": "PCI merchant levels",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What is the maximum prison term for willfully certifying a false report under SOX Section 906?",
+  "answerable": false,
+  "topic": "SOX 906 prison term",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "At what age can a child consent to information society services under the GDPR?",
+  "answerable": false,
+  "topic": "GDPR child consent age",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "How often must penetration testing be performed under PCI DSS?",
+  "answerable": false,
+  "topic": "PCI penetration testing",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What civil penalties can OFAC impose for a sanctions violation?",
+  "answerable": false,
+  "topic": "OFAC civil penalties",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What does the 2024 HIPAA reproductive health care privacy rule prohibit?",
+  "answerable": false,
+  "topic": "HIPAA reproductive health rule",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Which countries has the European Commission found to provide adequate data protection?",
+  "answerable": false,
+  "topic": "GDPR adequacy countries",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What must a company disclose about a material cybersecurity incident under Form 8-K Item 1.05?",
+  "answerable": false,
+  "topic": "SEC Form 8-K Item 1.05",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What does the Connecticut Data Privacy Act require for data protection assessments?",
+  "answerable": false,
+  "topic": "Connecticut Data Privacy Act",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What does the PCI PIN Security standard require for PIN entry devices?",
+  "answerable": false,
+  "topic": "PCI PIN Security",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What does the HIPAA Safe Harbor method require to de-identify health data?",
+  "answerable": false,
+  "topic": "HIPAA de-identification",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What does the AML policy require for cryptocurrency transactions?",
+  "answerable": false,
+  "topic": "AML crypto",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Which Form 8-K item must a company file when it changes its outside auditor?",
+  "answerable": false,
+  "topic": "SEC auditor change filing",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "What fine applies under the GDPR for failing to appoint a Data Protection Officer?",
+  "answerable": false,
+  "topic": "GDPR DPO fine",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "Does the CCPA give employees rights over their workplace monitoring data?",
+  "answerable": false,
+  "topic": "CCPA employee data",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "When does HIPAA require authorization for marketing communications that are paid for by a third party?",
+  "answerable": false,
+  "topic": "HIPAA marketing",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "How often must the lead audit partner rotate under the Sarbanes-Oxley Act?",
+  "answerable": false,
+  "topic": "SOX audit partner rotation",
+  "split": "test4_newfacts"
+ },
+ {
+  "q": "How does section 314(b) information sharing between financial institutions work?",
+  "answerable": false,
+  "topic": "AML 314(b)",
+  "split": "test4_newfacts"
+ }
+]

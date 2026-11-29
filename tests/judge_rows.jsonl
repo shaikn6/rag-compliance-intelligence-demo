@@ -1,0 +1,279 @@
+{"source": "own", "key": ["Set 3", "extractive", "How many calendar days does the compliance team have to file a SAR with FinCEN after detecting suspicious activity?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "How many calendar days does the compliance team have to file a SAR with FinCEN after detecting suspicious activity?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "Which FinCEN form is used for currency transaction reports?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "Which FinCEN form is used for currency transaction reports?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "How quickly must a blocked transaction that matches a sanctions list be reported to OFAC?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "How quickly must a blocked transaction that matches a sanctions list be reported to OFAC?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "At what ownership percentage must beneficial owners be identified for enhanced due diligence customers?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "At what ownership percentage must beneficial owners be identified for enhanced due diligence customers?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "How soon after detection must a personal data breach be escalated to the DPO?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "How soon after detection must a personal data breach be escalated to the DPO?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "In what kind of format can data subjects receive their data under the portability right?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "In what kind of format can data subjects receive their data under the portability right?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "Which court ruling made transfer impact assessments necessary before relying on standard contractual clauses?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "Which court ruling made transfer impact assessments necessary before relying on standard contractual clauses?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "On what date did the GDPR become enforceable?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "On what date did the GDPR become enforceable?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "Which SOX section requires the external auditor to attest to management's ICFR assessment?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "Which SOX section requires the external auditor to attest to management's ICFR assessment?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "How many components make up the COSO internal control framework?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "How many components make up the COSO internal control framework?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "Who must approve manual top-side adjustments to the books?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "Who must approve manual top-side adjustments to the books?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "A health data breach affects 800 residents of one state. Which outlets must the covered entity notify besides the individuals?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "A health data breach affects 800 residents of one state. Which outlets must the covered entity notify besides the individuals?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "Which HHS office enforces HIPAA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "Which HHS office enforces HIPAA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "How long does a covered entity have to act on a patient's request to get a copy of their health records?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "How long does a covered entity have to act on a patient's request to get a copy of their health records?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "What is the largest administrative fine the CCPA allows for an intentional violation?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "What is the largest administrative fine the CCPA allows for an intentional violation?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "Above what annual gross revenue does a for-profit business fall under the CCPA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "Above what annual gross revenue does a for-profit business fall under the CCPA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "What is the most a consumer can recover in statutory damages per incident after a breach of nonencrypted personal information in California?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "What is the most a consumer can recover in statutory damages per incident after a breach of nonencrypted personal information in California?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "extractive", "Who completes a Report on Compliance for PCI DSS validation?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 3", "llm", "Who completes a Report on Compliance for PCI DSS validation?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Within what time window does moving funds rapidly through multiple accounts count as a suspicious activity indicator?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Within what time window does moving funds rapidly through multiple accounts count as a suspicious activity indicator?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Which kind of companies, besides customers with complex ownership structures, require enhanced due diligence?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Which kind of companies, besides customers with complex ownership structures, require enhanced due diligence?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Besides employees, who else must follow the AML policy?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Besides employees, who else must follow the AML policy?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "How many consumers or households must a business buy, sell or share personal information about to be covered by the CCPA?"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "How many consumers or households must a business buy, sell or share personal information about to be covered by the CCPA?"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "How often must a business update its CCPA privacy policy?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "How often must a business update its CCPA privacy policy?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "What share of annual revenue from selling or sharing personal information brings a business under the CCPA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "What share of annual revenue from selling or sharing personal information brings a business under the CCPA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "On what date did the CPRA amendments take effect?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "On what date did the CPRA amendments take effect?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "What was the minimum password length in PCI DSS version 3.2.1?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "What was the minimum password length in PCI DSS version 3.2.1?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Which PCI DSS requirement restricts physical access to cardholder data?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Which PCI DSS requirement restricts physical access to cardholder data?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Since PCI DSS is not a statute, through whom is it enforced?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Since PCI DSS is not a statute, through whom is it enforced?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Which office enforces HIPAA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Which office enforces HIPAA?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Who enforces HIPAA criminal penalties?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Who enforces HIPAA criminal penalties?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "For a breach affecting fewer than 500 individuals, how often does the covered entity notify the HHS Secretary?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "For a breach affecting fewer than 500 individuals, how often does the covered entity notify the HHS Secretary?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Which technical safeguard logs users out of systems containing ePHI?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Which technical safeguard logs users out of systems containing ePHI?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Besides the European Union, residents of which area are covered by the GDPR framework?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Besides the European Union, residents of which area are covered by the GDPR framework?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Who acts as the contact point for supervisory authorities and data subjects?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Who acts as the contact point for supervisory authorities and data subjects?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "Besides Sections 302 and 404, which SOX sections are listed as key provisions?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "Besides Sections 302 and 404, which SOX sections are listed as key provisions?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "What must every journal entry reference?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "What must every journal entry reference?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "extractive", "In which quarter does current-year SOX control testing begin?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "own", "key": ["Set 4", "llm", "In which quarter does current-year SOX control testing begin?"], "label": "CORRECT", "raw": "CORRECT\n", "Es": null, "Cs": null}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "03f2b12a-bad7-4ceb-8875-e86384e9ea98"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.8836531460285186, "Cs": 0.5123991549015046}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "03f2b12a-bad7-4ceb-8875-e86384e9ea98"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.986676037311554, "Cs": 0.7819818556308746}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "775af9f2-8a04-4464-a9f2-e45be4a02fd1"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.766587246209383, "Cs": 0.1866858487483114}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "775af9f2-8a04-4464-a9f2-e45be4a02fd1"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.6345813479274511, "Cs": 0.17893189599271864}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "ad1aa601-9790-4b91-aa8f-2e78bb46f17b"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.886788547039032, "Cs": 0.30111095012398437}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "ad1aa601-9790-4b91-aa8f-2e78bb46f17b"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.4168802940985188, "Cs": 0.01729694101959467}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "d1890234-68c7-47c8-a46e-9a596a0ff752"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9322124918301901, "Cs": 0.3095041587948799}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "d1890234-68c7-47c8-a46e-9a596a0ff752"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.012400122980276743, "Cs": 0.5937416404485703}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "5ca2a769-bdd7-42c1-997f-66c503d21ac9"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.6960815216104189, "Cs": 0.062191566141943135}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "5ca2a769-bdd7-42c1-997f-66c503d21ac9"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.8184479475021362, "Cs": 0.024782205000519753}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "0ed65563-60b7-4c8d-97ac-45c531189895"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8112343803048134, "Cs": 0.49687313940376043}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "0ed65563-60b7-4c8d-97ac-45c531189895"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5663988512009382, "Cs": 0.7188525021076202}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "c4e58388-f074-498b-bcb0-e0d2f8c98935"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6024692580103874, "Cs": 0.3788498491048813}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "c4e58388-f074-498b-bcb0-e0d2f8c98935"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.10509240441024303, "Cs": 0.01379746850579977}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "96dcd62e-70c0-4192-80d0-a1672ec3bab3"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8293329477310181, "Cs": 0.3918940207610528}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "96dcd62e-70c0-4192-80d0-a1672ec3bab3"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.3170246356748976, "Cs": 0.007155101891839877}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "45425b95-7262-431c-9fb6-8d7d4f57f948"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.759371260801951, "Cs": 0.618482917547226}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "45425b95-7262-431c-9fb6-8d7d4f57f948"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.19425062462687492, "Cs": 0.46886134147644043}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "fc87886f-d2d2-4d43-96b0-fa58c12fc51c"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7964683659374714, "Cs": 0.5333643415360712}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "fc87886f-d2d2-4d43-96b0-fa58c12fc51c"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8837438821792603, "Cs": 0.013696550391614437}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "b5d0d1f5-4b9f-4ceb-a516-97bf7f558229"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.8120596706867218, "Cs": 0.19272671057842672}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "b5d0d1f5-4b9f-4ceb-a516-97bf7f558229"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.6581304371356964, "Cs": 0.5192832946777344}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "30724531-29cd-4157-8394-5ff9d1a241b6"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7862380184233189, "Cs": 0.6877142786979675}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "30724531-29cd-4157-8394-5ff9d1a241b6"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.49407790694385767, "Cs": 0.21625772025436163}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "70718bc7-2fdd-46c0-8f2b-8302123f68c6"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.7268433223168055, "Cs": 0.07241165354692687}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "70718bc7-2fdd-46c0-8f2b-8302123f68c6"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.9949554800987244, "Cs": 0.00433097779750824}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "eb183134-d0be-4a3c-a935-7a39e9831fef"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6288647055625916, "Cs": 0.32402943074703217}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "eb183134-d0be-4a3c-a935-7a39e9831fef"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6381935137324035, "Cs": 0.015741949900984764}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "ad1a7d53-6104-49b9-8469-d86f337e4665"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7669143285602331, "Cs": 0.778610359877348}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "ad1a7d53-6104-49b9-8469-d86f337e4665"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7669143285602331, "Cs": 0.778610359877348}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "16c213cc-67c2-4239-b878-e200a8c5070d"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.21630047261714935, "Cs": 0.4205269254744053}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "16c213cc-67c2-4239-b878-e200a8c5070d"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.4136464297771454, "Cs": 0.4987229201942682}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "e58b5f6f-02ac-4d72-ac49-082a3f8810a3"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5504031777381897, "Cs": 0.9440301060676575}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "e58b5f6f-02ac-4d72-ac49-082a3f8810a3"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9368156393369039, "Cs": 0.03871508284161488}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "eed7fd05-59a0-48d8-ac75-c39d2448b4ff"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.750905861457189, "Cs": 0.4751970438907544}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "eed7fd05-59a0-48d8-ac75-c39d2448b4ff"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5229749791324139, "Cs": 0.2417328329756856}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "f0e208ec-f4a8-4299-961c-97f788e739c5"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9263466596603394, "Cs": 0.9645445346832275}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "f0e208ec-f4a8-4299-961c-97f788e739c5"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9939093589782715, "Cs": 0.028547294437885284}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "119ba071-b55a-4394-bebb-cd844fbf3003"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.7778155766427517, "Cs": 0.4802285849582404}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "119ba071-b55a-4394-bebb-cd844fbf3003"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.40855684876441956, "Cs": 0.980043888092041}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "0aa4b167-948d-423d-b07d-7ebb9dd5533a"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8190718665719032, "Cs": 0.8906123489141464}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "0aa4b167-948d-423d-b07d-7ebb9dd5533a"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9728955328464508, "Cs": 0.4492744402959943}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "e6ef79af-adfa-4a12-8262-225639ea1fe6"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.8085363581776619, "Cs": 0.3708870755508542}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "e6ef79af-adfa-4a12-8262-225639ea1fe6"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.21198658854700625, "Cs": 0.11470052134245634}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "6b9f7969-d732-41c5-b80e-e3901ac876a8"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.7767324335873127, "Cs": 0.20811295928433537}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "6b9f7969-d732-41c5-b80e-e3901ac876a8"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5211949534714222, "Cs": 0.026376159163191915}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "f818dcf9-a6e2-4552-8923-0fba947e3ac1"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.741569330294927, "Cs": 0.691697284579277}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "f818dcf9-a6e2-4552-8923-0fba947e3ac1"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.011036566458642483, "Cs": 0.9882462620735168}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "d3fa12cf-aa6d-4f99-9dd6-f6a24412b17e"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.765914898365736, "Cs": 0.8864867836236954}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "d3fa12cf-aa6d-4f99-9dd6-f6a24412b17e"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5543499008286744, "Cs": 0.31490309280343354}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "43b7cfd9-b1b2-422a-b525-8817961f5754"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7637132108211517, "Cs": 0.2943555700282256}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "43b7cfd9-b1b2-422a-b525-8817961f5754"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7637132108211517, "Cs": 0.2943555700282256}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "e8ba4c9b-ef86-4e26-8a60-5c09a650c45a"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8326528489589691, "Cs": 0.9020841240882873}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "e8ba4c9b-ef86-4e26-8a60-5c09a650c45a"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.6497090458869934, "Cs": 0.6587261060873667}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "21d25889-ef31-4014-b319-39b33d744e20"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8912547379732132, "Cs": 0.4346407288685441}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "21d25889-ef31-4014-b319-39b33d744e20"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.4129492938518524, "Cs": 0.517445981502533}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "5b7c9f77-d850-4449-bdb8-abbc15701368"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.18523694574832916, "Cs": 0.39027687907218933}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "a5f3167d-19e2-47b1-a3d2-f70e6881eddb"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7938311137259007, "Cs": 0.2022076586727053}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "a5f3167d-19e2-47b1-a3d2-f70e6881eddb"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.028007159009575844, "Cs": 0.005978026427328587}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "fbed2ec4-49b8-4b0e-a41a-cb00b8650104"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.8884477913379669, "Cs": 0.9057070851325989}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "fbed2ec4-49b8-4b0e-a41a-cb00b8650104"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.9866917729377747, "Cs": 0.9951995611190796}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "7bfae904-82cb-4876-9260-660d38a80c35"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7686883583664894, "Cs": 0.5682779939379543}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "7bfae904-82cb-4876-9260-660d38a80c35"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.013096623588353395, "Cs": 0.005509182112291455}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "5b88ec60-8efb-4525-a1ca-3cf883191f89"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7571913500626882, "Cs": 0.20965905378883085}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "5b88ec60-8efb-4525-a1ca-3cf883191f89"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7571913500626882, "Cs": 0.20965905378883085}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "8d8a1022-6316-4d50-b9c2-d5eefc434ac9"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7953090034425259, "Cs": 0.24012509221211076}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "8d8a1022-6316-4d50-b9c2-d5eefc434ac9"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.18249424795309702, "Cs": 0.013344884539643923}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "8dc54d83-671f-4111-ae1f-8b229717b5e2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7825134471058846, "Cs": 0.1580869661993347}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "8dc54d83-671f-4111-ae1f-8b229717b5e2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.003521045669913292, "Cs": 0.012097291648387909}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "65fde3e1-8d47-47a9-9163-c0fe9681d5bb"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.12416569888591766, "Cs": 0.09298033267259598}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "65fde3e1-8d47-47a9-9163-c0fe9681d5bb"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.9941936135292053, "Cs": 0.07651317119598389}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "de0c6e6f-d425-4948-8f35-8c76dd14fe66"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7794687300920486, "Cs": 0.2943413130706176}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "de0c6e6f-d425-4948-8f35-8c76dd14fe66"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.3085958017036319, "Cs": 0.34767699846997857}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "081a5023-e893-4e09-a2c1-274a0043f69e"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7929619029164314, "Cs": 0.8941590189933777}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "081a5023-e893-4e09-a2c1-274a0043f69e"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7929619029164314, "Cs": 0.8941590189933777}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "7b9f39fa-188d-40f9-ac6c-98bc7cf71074"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7737995088100433, "Cs": 0.2744782902300358}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "7b9f39fa-188d-40f9-ac6c-98bc7cf71074"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9917387366294861, "Cs": 0.3739767987281084}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "f12873b3-146b-4936-9d87-676898948771"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.7624229826033115, "Cs": 0.695235226303339}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "f12873b3-146b-4936-9d87-676898948771"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.49045338621363044, "Cs": 0.14166438858956099}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "e6bad709-8497-44d4-a260-2277ed9278dc"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7866357862949371, "Cs": 0.38817258179187775}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "e6bad709-8497-44d4-a260-2277ed9278dc"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.549225427210331, "Cs": 0.5829664021730423}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "a7e45fd8-4391-4d7b-8783-7da138962a86"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.7599756624549627, "Cs": 0.44516363297589123}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "a7e45fd8-4391-4d7b-8783-7da138962a86"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.08072218298912048, "Cs": 0.9560115933418274}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "950f6df1-2f1e-48d3-aab8-540562a0ed5d"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8630075752735138, "Cs": 0.45551888458430767}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "950f6df1-2f1e-48d3-aab8-540562a0ed5d"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8199003537495931, "Cs": 0.3115903547344108}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "b09fbd5b-0916-479d-8ad9-4923578517ea"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7598195727914572, "Cs": 0.10310449835378677}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "b09fbd5b-0916-479d-8ad9-4923578517ea"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9950233697891235, "Cs": 0.018432511016726494}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "a980e1ac-809e-42d7-90a3-79279066f809"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7944993749260902, "Cs": 0.14684057189151645}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "a980e1ac-809e-42d7-90a3-79279066f809"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7944993749260902, "Cs": 0.14684057189151645}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "3a7a2472-59b9-4ae2-a71a-abe8c9792dfb"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6827865069111189, "Cs": 0.10092042828910053}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "3a7a2472-59b9-4ae2-a71a-abe8c9792dfb"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.450314335845178, "Cs": 0.06640689604682848}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "55ad4713-26ed-48a6-8c6c-b36cefb85504"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.6991741905609766, "Cs": 0.499754066268603}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "55ad4713-26ed-48a6-8c6c-b36cefb85504"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.6991741905609766, "Cs": 0.499754066268603}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "9df1f42a-a37f-435a-b619-3ebe74b485e1"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7825179807841778, "Cs": 0.5578539557754993}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "9df1f42a-a37f-435a-b619-3ebe74b485e1"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9889681935310364, "Cs": 0.8115110993385315}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "a725e5c3-ce01-443d-9b15-3a5fcc23f981"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7825007550418377, "Cs": 0.10728654556442052}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "a725e5c3-ce01-443d-9b15-3a5fcc23f981"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.13846910775949559, "Cs": 0.037939019578819476}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "4a9f710b-fc0b-40ee-82f4-81538d1a657d"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7405080646276474, "Cs": 0.9226925224065781}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "4a9f710b-fc0b-40ee-82f4-81538d1a657d"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7405080646276474, "Cs": 0.9226925224065781}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "df2750df-6333-4a8e-94f0-be7345154a00"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.952419102191925, "Cs": 0.03841333122303089}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "df2750df-6333-4a8e-94f0-be7345154a00"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.5538143509378036, "Cs": 0.4701922756309311}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "a6c61e93-f468-4fd0-881e-7183f7e5870a"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.8227595314383507, "Cs": 0.41286892630159855}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "a6c61e93-f468-4fd0-881e-7183f7e5870a"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.1574159434530884, "Cs": 0.04814040940254927}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "e52fd63e-64a0-4124-b3ab-9fe9fc939dc0"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8162866905331612, "Cs": 0.09510530752595514}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "e52fd63e-64a0-4124-b3ab-9fe9fc939dc0"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6429682653397322, "Cs": 0.006400365654068689}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "f3a4861c-ad76-4bd7-9dc7-70b7e5115df2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7687224633991718, "Cs": 0.7281827181577682}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "f3a4861c-ad76-4bd7-9dc7-70b7e5115df2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9785482883453369, "Cs": 0.7637156844139099}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "4acadad3-49a1-4ad3-a0e3-1cdc5818e35c"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.8028148412704468, "Cs": 0.884110152721405}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "4acadad3-49a1-4ad3-a0e3-1cdc5818e35c"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.47024591639637947, "Cs": 0.49998062709346414}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "b89dc6f7-88e3-4872-af31-41d5756664d4"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7894180156290531, "Cs": 0.11549027322325855}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "b89dc6f7-88e3-4872-af31-41d5756664d4"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7894180156290531, "Cs": 0.11549027322325855}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "1daf7bbd-04a4-461a-9a6a-a2c7ad2ba326"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.5925328582525253, "Cs": 0.695403441786766}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "1daf7bbd-04a4-461a-9a6a-a2c7ad2ba326"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.007253499701619148, "Cs": 0.9406164288520813}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "2f0a888a-a0c1-425a-bab8-b46a745d8082"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5379379093647003, "Cs": 0.4872768372297287}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "2f0a888a-a0c1-425a-bab8-b46a745d8082"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5379379093647003, "Cs": 0.4872768372297287}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "caccc37a-3c2a-40be-8e11-b17187a69d32"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7937514893710613, "Cs": 0.34923328552395105}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "caccc37a-3c2a-40be-8e11-b17187a69d32"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.02728975936770439, "Cs": 0.7629280090332031}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "fe0fd6b7-6a44-43f2-92c1-eb5db379ab76"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.777186457067728, "Cs": 0.2692699832841754}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "fe0fd6b7-6a44-43f2-92c1-eb5db379ab76"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5541018508374691, "Cs": 0.32936269184574485}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "cadff9b9-5dcb-4460-9379-67e859fb7325"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7228671312332153, "Cs": 0.26945842740436393}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "cadff9b9-5dcb-4460-9379-67e859fb7325"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.017657389864325523, "Cs": 0.014348848722875118}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "46d1b55b-582b-462e-b112-46626996d523"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.8733848631381989, "Cs": 0.2629447041545063}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "46d1b55b-582b-462e-b112-46626996d523"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.0499420166015625, "Cs": 0.007941650925204158}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "d8fffaf0-2074-48e5-9aa8-755d7fc41758"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.7797358930110931, "Cs": 0.4784641607354085}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "d8fffaf0-2074-48e5-9aa8-755d7fc41758"], "label": "PARTIAL", "raw": "PARTIAL.", "Es": 0.14918160500625768, "Cs": 0.04801355488598347}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "f650c618-ae85-47a4-a4ab-5a0e2e1a93e2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7449068380519748, "Cs": 0.7693276666104794}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "f650c618-ae85-47a4-a4ab-5a0e2e1a93e2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7891899347305298, "Cs": 0.5582605227828026}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "a84b2dd5-4e74-418e-9412-b2116007a438"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8007040843367577, "Cs": 0.5937402993440628}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "a84b2dd5-4e74-418e-9412-b2116007a438"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8566438953081766, "Cs": 0.46743670105934143}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "b15febfd-7251-4e97-9b83-4467f47c3f86"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8767334371805191, "Cs": 0.7636359203606844}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "b15febfd-7251-4e97-9b83-4467f47c3f86"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.10641131193066637, "Cs": 0.21382795150081316}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "dd4ca88e-e351-44e9-b248-9a0a9e41d3f7"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.8417024537920952, "Cs": 0.34613781538791955}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "dd4ca88e-e351-44e9-b248-9a0a9e41d3f7"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.1423623263835907, "Cs": 0.8364084362983704}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "6b914921-4e29-409e-a00b-a4da17815fa6"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.7352510392665863, "Cs": 0.13412896916270256}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "6b914921-4e29-409e-a00b-a4da17815fa6"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.34698222135193646, "Cs": 0.11164594936417416}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "0cc0af2b-6d1b-4d23-9318-dc1063fb5b6d"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.7506599118933082, "Cs": 0.07054190896451473}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "44392087-a40b-4ab6-9e3b-5c88d678cbef"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.847943589091301, "Cs": 0.15635509602725506}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "44392087-a40b-4ab6-9e3b-5c88d678cbef"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6124852076172829, "Cs": 0.07066670921631157}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "1e6b3feb-87ff-4cfc-9830-7240a476c2f2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8802915196865797, "Cs": 0.3276691390783526}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "1e6b3feb-87ff-4cfc-9830-7240a476c2f2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.19007601216435432, "Cs": 0.5865824073553085}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "76536f4a-40e6-48b8-81f1-61b9c4897f0d"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.8292161077260971, "Cs": 0.5392178875626996}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "76536f4a-40e6-48b8-81f1-61b9c4897f0d"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.1621740685077384, "Cs": 0.15106540953274816}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "2d0eff2a-6ae1-4aa3-be9c-1c7c1ea7b9b5"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9644626975059509, "Cs": 0.39276301860809326}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "2d0eff2a-6ae1-4aa3-be9c-1c7c1ea7b9b5"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9644626975059509, "Cs": 0.39276301860809326}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "5e65e7e2-1473-44ba-b3d4-4a5b134eb81f"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9859850207964579, "Cs": 0.04745189348856608}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "5e65e7e2-1473-44ba-b3d4-4a5b134eb81f"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9859850207964579, "Cs": 0.04745189348856608}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "c28b7c42-690a-4cfb-a6db-0a045c37054c"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8785808483759562, "Cs": 0.3811066523194313}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "c28b7c42-690a-4cfb-a6db-0a045c37054c"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8276071548461914, "Cs": 0.1398411998525262}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "67967e71-0f5b-4930-a02b-13436c80be56"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.32922178506851196, "Cs": 0.6551841348409653}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "67967e71-0f5b-4930-a02b-13436c80be56"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9901856184005737, "Cs": 0.10959736257791519}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "9da6a87b-8c68-498f-8543-082d60295b2a"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5435942076146603, "Cs": 0.42768098413944244}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "9da6a87b-8c68-498f-8543-082d60295b2a"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9883578419685364, "Cs": 0.9232513308525085}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "9fcb452c-170f-456a-85ed-4960c90e5d02"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7763622303803762, "Cs": 0.3879674958686034}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "9fcb452c-170f-456a-85ed-4960c90e5d02"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9787892401218414, "Cs": 0.008837547153234482}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "1cbf6cca-771c-46af-b704-de716ffc7c29"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.6879146049420038, "Cs": 0.05628414358943701}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "1cbf6cca-771c-46af-b704-de716ffc7c29"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8338801860809326, "Cs": 0.0041459486819803715}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "5a0b47c4-77ae-4abf-9601-d321863466c2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6903711433211962, "Cs": 0.13636420713737607}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "5a0b47c4-77ae-4abf-9601-d321863466c2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9924811124801636, "Cs": 0.011364693753421307}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "5cddafc3-915b-439a-bed2-6f841d085c4f"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7627485990524292, "Cs": 0.5892590681711832}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "5cddafc3-915b-439a-bed2-6f841d085c4f"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.956773966550827, "Cs": 0.11991975829005241}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "883e7b17-fd66-45fd-b78f-6a52b4818172"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7933495491743088, "Cs": 0.32124507799744606}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "883e7b17-fd66-45fd-b78f-6a52b4818172"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.938583254814148, "Cs": 0.378628217925628}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "aca3875e-03be-4414-99ba-4769fe80e4da"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7544105974957347, "Cs": 0.16064285032916814}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "aca3875e-03be-4414-99ba-4769fe80e4da"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.526722239330411, "Cs": 0.4934987723827362}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "b6a3827b-05e0-40ca-8ac2-3ec92f629349"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5387176163494587, "Cs": 0.9895511269569397}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "b6a3827b-05e0-40ca-8ac2-3ec92f629349"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.3391869423600535, "Cs": 0.6648441886839768}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "e53fff4e-cd59-496a-abbf-a91c5b9aaf90"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.7965717129409313, "Cs": 0.4071944288443774}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "e53fff4e-cd59-496a-abbf-a91c5b9aaf90"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.48481812281534076, "Cs": 0.009074836736544967}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "cd75d1e9-b061-4251-88af-2d75c0009e1a"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.5582929030060768, "Cs": 0.4071755490731448}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "cd75d1e9-b061-4251-88af-2d75c0009e1a"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.03127789869904518, "Cs": 0.18350891768932343}
+{"source": "obliqa", "key": ["answerable_full_index", "extractive", "2cdbce6f-8191-42cd-b3a9-0edd9e8cc8a8"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7129181623458862, "Cs": 0.5659214109182358}
+{"source": "obliqa", "key": ["answerable_full_index", "llm", "2cdbce6f-8191-42cd-b3a9-0edd9e8cc8a8"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.623974084854126, "Cs": 0.9605267643928528}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "03737a34-21c5-486d-8613-c2c629163d87"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7699966821819544, "Cs": 0.6133317574858665}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "03737a34-21c5-486d-8613-c2c629163d87"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9925927519798279, "Cs": 0.22022055089473724}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "6cde3f68-4972-4766-ba54-c336c278c01f"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.4969758871011436, "Cs": 0.007253366289660335}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "6cde3f68-4972-4766-ba54-c336c278c01f"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.6341203718135754, "Cs": 0.0058604897155116005}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "c57c04a4-399f-406a-8822-ba707a12f1d6"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.6482696235179901, "Cs": 0.6767204850912094}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "c57c04a4-399f-406a-8822-ba707a12f1d6"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9236795902252197, "Cs": 0.6342535360405842}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "0bb69524-0884-4f2d-a02f-89777c974b75"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.9643601179122925, "Cs": 0.4103429727256298}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "0bb69524-0884-4f2d-a02f-89777c974b75"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.48720239972074825, "Cs": 0.6789575417836508}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "3d714dfc-91c1-4268-b98f-7661cee70082"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.6080866058667501, "Cs": 0.14709592424333096}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "3d714dfc-91c1-4268-b98f-7661cee70082"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.15642244617144266, "Cs": 0.3629791945762311}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "6b64bbdc-4255-4edd-a317-713bdee083a0"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.8801948343004499, "Cs": 0.5187775466058936}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "6b64bbdc-4255-4edd-a317-713bdee083a0"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.4000765077653341, "Cs": 0.040034383710008115}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "dd01376d-e2b6-46ff-88cb-e0bd903f42d2"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.7775144800543785, "Cs": 0.18373363092541695}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "dd01376d-e2b6-46ff-88cb-e0bd903f42d2"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.7775144800543785, "Cs": 0.18373363092541695}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "fe4d7d0d-ea9b-416e-90a9-696461c5b484"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.797658160328865, "Cs": 0.3103063595481217}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "fe4d7d0d-ea9b-416e-90a9-696461c5b484"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.5192952454090118, "Cs": 0.02346842084079981}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "d5830e3e-7fa4-4220-8eca-c8e4b3b37a87"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.8320104479789734, "Cs": 0.21856331825256348}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "d5830e3e-7fa4-4220-8eca-c8e4b3b37a87"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.2228056937456131, "Cs": 0.020087676588445902}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "62a5f9b3-4432-46a5-943c-c6b865febd9e"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7933196350932121, "Cs": 0.40089616645127535}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "62a5f9b3-4432-46a5-943c-c6b865febd9e"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.003005417063832283, "Cs": 0.0010412288829684258}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "1d2561ae-82de-47a3-befd-5d8f352099ff"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.7778575904667377, "Cs": 0.36365065549034625}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "5f1cf12c-41cf-4637-8ba2-43e464390bf1"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7830036381880442, "Cs": 0.23155862372368574}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "5f1cf12c-41cf-4637-8ba2-43e464390bf1"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9279601573944092, "Cs": 0.005858091986738145}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "e52fd63e-64a0-4124-b3ab-9fe9fc939dc0"], "label": "PARTIAL", "raw": "PARTIAL\n", "Es": 0.7721534855663776, "Cs": 0.04833023337414488}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "e52fd63e-64a0-4124-b3ab-9fe9fc939dc0"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.663408542672793, "Cs": 0.0073058711520085735}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "7fa708f6-f140-43ae-8086-888531566738"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.9471386075019836, "Cs": 0.01939457965393861}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "7fa708f6-f140-43ae-8086-888531566738"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.004170692875050008, "Cs": 0.006727918051183224}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "80870380-ce77-40ec-99e8-029bdaed58ed"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7755392889181772, "Cs": 0.08037561116119225}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "80870380-ce77-40ec-99e8-029bdaed58ed"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7755392889181772, "Cs": 0.08037561116119225}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "5cd3f70f-bd6d-425c-954b-255581b41be2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.7683893069624901, "Cs": 0.12119066261220723}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "5cd3f70f-bd6d-425c-954b-255581b41be2"], "label": "CORRECT", "raw": "CORRECT\n", "Es": 0.9481901327768961, "Cs": 0.04544060840271413}
+{"source": "obliqa", "key": ["unanswerable_holdout", "extractive", "cd5003ce-34d1-4923-a7a8-8ae8cfecfac5"], "label": "INCORRECT", "raw": "INCORRECT", "Es": 0.48358094692230225, "Cs": 0.3983553349971771}
+{"source": "obliqa", "key": ["unanswerable_holdout", "llm", "cd5003ce-34d1-4923-a7a8-8ae8cfecfac5"], "label": "PARTIAL", "raw": "PARTIAL:", "Es": 0.020695434999652207, "Cs": 0.16582519665826112}

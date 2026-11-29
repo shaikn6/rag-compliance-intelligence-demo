@@ -1,0 +1,123 @@
+{
+  "criterion": "Maximise balanced accuracy on ObliQA dev (mean of the answerable share answered and the unanswerable share refused). Candidates are midpoints between distinct consecutive dev scores plus 0 and 1. Ties use the lowest threshold.",
+  "rules": [
+    {
+      "label": "This app (answerability \u2265 0.92 + name check)",
+      "threshold": 0.92,
+      "fitted_on": "this Space's own question sets (tuned there)",
+      "dev": {
+        "answered_answerable": {
+          "k": 1779,
+          "n": 1944
+        },
+        "refused_unanswerable": {
+          "k": 395,
+          "n": 695
+        },
+        "balanced_accuracy": 0.7417343902655653
+      },
+      "test": {
+        "answered_answerable": {
+          "k": 1673,
+          "n": 1844
+        },
+        "refused_unanswerable": {
+          "k": 416,
+          "n": 765
+        },
+        "balanced_accuracy": 0.7255288304765145
+      }
+    },
+    {
+      "label": "Answerability threshold fitted on ObliQA dev (+ name check)",
+      "threshold": 0.9872224209015613,
+      "fitted_on": "ObliQA dev hold-out",
+      "dev": {
+        "answered_answerable": {
+          "k": 1490,
+          "n": 1944
+        },
+        "refused_unanswerable": {
+          "k": 559,
+          "n": 695
+        },
+        "balanced_accuracy": 0.785388726056192
+      },
+      "test": {
+        "answered_answerable": {
+          "k": 1393,
+          "n": 1844
+        },
+        "refused_unanswerable": {
+          "k": 597,
+          "n": 765
+        },
+        "balanced_accuracy": 0.7679075751775765
+      }
+    },
+    {
+      "label": "Similarity \u2265 0.50 (the earlier rule)",
+      "threshold": 0.5,
+      "fitted_on": "earlier version of this app",
+      "dev": {
+        "answered_answerable": {
+          "k": 1924,
+          "n": 1944
+        },
+        "refused_unanswerable": {
+          "k": 75,
+          "n": 695
+        },
+        "balanced_accuracy": 0.5488128016105633
+      },
+      "test": {
+        "answered_answerable": {
+          "k": 1835,
+          "n": 1844
+        },
+        "refused_unanswerable": {
+          "k": 73,
+          "n": 765
+        },
+        "balanced_accuracy": 0.5452720712290701
+      }
+    },
+    {
+      "label": "Similarity cutoff fitted on ObliQA dev",
+      "threshold": 0.6698761880397797,
+      "fitted_on": "ObliQA dev hold-out",
+      "dev": {
+        "answered_answerable": {
+          "k": 1431,
+          "n": 1944
+        },
+        "refused_unanswerable": {
+          "k": 526,
+          "n": 695
+        },
+        "balanced_accuracy": 0.746472821742606
+      },
+      "test": {
+        "answered_answerable": {
+          "k": 1369,
+          "n": 1844
+        },
+        "refused_unanswerable": {
+          "k": 543,
+          "n": 765
+        },
+        "balanced_accuracy": 0.7261058653396283
+      }
+    }
+  ],
+  "notes": [
+    "Thresholds were fitted on the ObliQA dev hold-out (13 documents removed, same filters as test).",
+    "The test hold-out was scored once with them. The test what-if grid at 0.5\u20130.95 had been seen before.",
+    "The app's own threshold is not changed by this fit."
+  ],
+  "reproducibility": {
+    "n_compared": 2609,
+    "max_abs_p_diff": 3.6369781624134845e-06,
+    "abstained_mismatches": 0
+  }
+}

@@ -1,0 +1,16 @@
+426a2b2def261fc2db95a79cfbdb4501b7a80e83c7475e7b8b743755c6b172c1  rag/__init__.py
+aa8ac8787bcad2154aa771bbeecef58e197ea5c1419f31455bdbffe4ad31d4e6  rag/document_loader.py
+546846d168c76d258b036f5cd26b0d4400ff4d566485cb22d04741f1a3ff7fea  rag/generator.py
+453c7131d5e4ea75a2fbdcb0494940b6cd4cd2939ea5e64d4f79373d9acd3f24  rag/llm_generator.py
+3872dc83969d897cf1c1e63181c4252f97d7f392da851a6d78d35793ebfa0b50  rag/pipeline.py
+b9dd67399fcfe8de1af5f79fa80da4d6a23231ce3d87917425e99b19b089bc2f  rag/retriever.py
+6036482b0303dc92a2420c1d270d0207cb2ba6a82d877fe339f8189c761dbe2a  rag/vector_store.py
+9102686d0213a48b757aaef62fb5efc6e8ac6f9ff29976caae69e1479c28ed3a  tests/evaluate.py
+82d2bfae449afe1c8fe706e3aa740848ffba3b30af9e2df4923961e878b83cff  tests/evaluate_llm.py
+848af709477194e360063362f29f543d93104f1a6cfb3dcbdcd0c59301007760  tests/judge_answers.py
+0becd5edb74f45e8488794d86ce32d761aaea2642675c666b0a26ca17dbd05c6  tests/evaluate_obliqa.py
+545c260afa508d6c0d83fa8cdb5e3268b992787e0bb0cc132715f8b1634807e3  tests/fit_obliqa_refusal.py
+5847608e096cb6c52a53d36ceec9b98f2c09669d407c16b7bc3c701fef6c4728  requirements.txt
+frozen_utc 2026-11-28T20:07:13Z
+status code for the post-hoc re-run with the final round-3 quote rule (keeps the three-sentence pool's lead quote); rule chosen on tuned questions only; sets 3, 4 and 5 are re-run, not used to choose it
+scratch_commit 9mark9/push10-scratch@02ceed065cf421f4beaa99596fefa1477e96f146 2026-11-28T20:07:13Z (this file without this line, at rag-compliance-intelligence-demo/frozen/round3_final_rule.sha256.txt)

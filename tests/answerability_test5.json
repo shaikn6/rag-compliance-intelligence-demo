@@ -1,0 +1,196 @@
+[
+  {
+    "q": "Who must a covered entity notify within 60 days when a breach affects 500 or more individuals?",
+    "answerable": true,
+    "expected": "Secretary",
+    "alternates": [],
+    "doc": "hipaa_privacy_security",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Under which 2009 act are business associates directly liable for HIPAA compliance?",
+    "answerable": true,
+    "expected": "HITECH",
+    "alternates": [],
+    "doc": "hipaa_privacy_security",
+    "split": "test5_round3"
+  },
+  {
+    "q": "For which purposes may PHI be used or disclosed without the individual's authorization?",
+    "answerable": true,
+    "expected": "treatment, payment",
+    "alternates": [],
+    "doc": "hipaa_privacy_security",
+    "split": "test5_round3"
+  },
+  {
+    "q": "How are HIPAA civil penalty amounts per violation adjusted each year?",
+    "answerable": true,
+    "expected": "inflation",
+    "alternates": [],
+    "doc": "hipaa_privacy_security",
+    "split": "test5_round3"
+  },
+  {
+    "q": "How much protected health information may a covered entity use, disclose or request for a purpose?",
+    "answerable": true,
+    "expected": "minimum amount",
+    "alternates": [],
+    "doc": "hipaa_privacy_security",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which PCI DSS requirement protects systems against malicious software?",
+    "answerable": true,
+    "expected": "Requirement 5",
+    "alternates": [],
+    "doc": "pci_dss",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which PCI DSS requirement covers logging and monitoring access to cardholder data?",
+    "answerable": true,
+    "expected": "Requirement 10",
+    "alternates": [],
+    "doc": "pci_dss",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which PCI DSS requirement covers strong cryptography for cardholder data sent over public networks?",
+    "answerable": true,
+    "expected": "Requirement 4",
+    "alternates": [],
+    "doc": "pci_dss",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Who carries out the quarterly network scans used in PCI DSS validation?",
+    "answerable": true,
+    "expected": "Approved Scanning Vendor",
+    "alternates": [],
+    "doc": "pci_dss",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which techniques can make a stored PAN unreadable?",
+    "answerable": true,
+    "expected": "one-way hashes",
+    "alternates": [
+      "truncation",
+      "index tokens",
+      "strong cryptography"
+    ],
+    "doc": "pci_dss",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Apart from the PAN, which elements can cardholder data include?",
+    "answerable": true,
+    "expected": "service code",
+    "alternates": [
+      "expiration date",
+      "cardholder name"
+    ],
+    "doc": "pci_dss",
+    "split": "test5_round3"
+  },
+  {
+    "q": "What is the maximum CCPA administrative fine for a violation that is not intentional?",
+    "answerable": true,
+    "expected": "2,500",
+    "alternates": [],
+    "doc": "ccpa_privacy",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Violations involving the personal information of consumers under what age carry the higher CCPA fine?",
+    "answerable": true,
+    "expected": "16",
+    "alternates": [],
+    "doc": "ccpa_privacy",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which kinds of data does the CPRA count as sensitive personal information?",
+    "answerable": true,
+    "expected": "precise geolocation",
+    "alternates": [
+      "government identifiers",
+      "financial account details"
+    ],
+    "doc": "ccpa_privacy",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which GDPR legal basis applies when processing is required by law?",
+    "answerable": true,
+    "expected": "legal obligation",
+    "alternates": [],
+    "doc": "gdpr_compliance",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which environments must SDLC procedures keep separate for financial systems?",
+    "answerable": true,
+    "expected": "production environments",
+    "alternates": [],
+    "doc": "sox_controls",
+    "split": "test5_round3"
+  },
+  {
+    "q": "How often does management assess enterprise risks to financial reporting under the SOX controls?",
+    "answerable": true,
+    "expected": "annual enterprise risk assessment",
+    "alternates": [],
+    "doc": "sox_controls",
+    "split": "test5_round3"
+  },
+  {
+    "q": "How many days does a HIPAA business associate have to report a breach to the covered entity?",
+    "answerable": false,
+    "topic": "HIPAA business associate breach deadline",
+    "split": "test5_round3"
+  },
+  {
+    "q": "What is the minimum dollar amount of a HIPAA criminal fine?",
+    "answerable": false,
+    "topic": "HIPAA criminal fine amount",
+    "split": "test5_round3"
+  },
+  {
+    "q": "What monthly fine do card brands charge merchants that are not PCI DSS compliant?",
+    "answerable": false,
+    "topic": "PCI DSS monthly non-compliance fine",
+    "split": "test5_round3"
+  },
+  {
+    "q": "How many years must PCI DSS Reports on Compliance be kept?",
+    "answerable": false,
+    "topic": "PCI DSS ROC retention",
+    "split": "test5_round3"
+  },
+  {
+    "q": "How many employees must a company have before it needs to appoint a GDPR data protection officer?",
+    "answerable": false,
+    "topic": "GDPR DPO employee threshold",
+    "split": "test5_round3"
+  },
+  {
+    "q": "How often must remediated SOX key controls be retested?",
+    "answerable": false,
+    "topic": "SOX retest frequency",
+    "split": "test5_round3"
+  },
+  {
+    "q": "Which FinCEN form is used to report foreign bank accounts?",
+    "answerable": false,
+    "topic": "FBAR form",
+    "split": "test5_round3"
+  },
+  {
+    "q": "What is the daily CCPA penalty for failing to post a privacy policy?",
+    "answerable": false,
+    "topic": "CCPA daily privacy policy penalty",
+    "split": "test5_round3"
+  }
+]

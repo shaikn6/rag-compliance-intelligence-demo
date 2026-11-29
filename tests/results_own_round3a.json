@@ -1,0 +1,525 @@
+{
+  "rubric": "answer contains the expected fact after normalization (tests/evaluate.py:contains_fact)",
+  "columns": [
+    {
+      "key": "dense",
+      "label": "Plain dense RAG (baseline)"
+    },
+    {
+      "key": "sim050",
+      "label": "Similarity ≥ 0.50"
+    },
+    {
+      "key": "simfit",
+      "label": "Similarity cutoff fitted on ObliQA dev"
+    },
+    {
+      "key": "app",
+      "label": "This app"
+    }
+  ],
+  "rows": [
+    {
+      "label": "KNOWN",
+      "kind": "correct",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 13,
+          "n": 14
+        },
+        "sim050": {
+          "k": 14,
+          "n": 14
+        },
+        "simfit": {
+          "k": 9,
+          "n": 14
+        },
+        "app": {
+          "k": 14,
+          "n": 14
+        }
+      }
+    },
+    {
+      "label": "HELD_OUT",
+      "kind": "correct",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 37,
+          "n": 44
+        },
+        "sim050": {
+          "k": 42,
+          "n": 44
+        },
+        "simfit": {
+          "k": 27,
+          "n": 44
+        },
+        "app": {
+          "k": 42,
+          "n": 44
+        }
+      }
+    },
+    {
+      "label": "FRESH + FRESH_2",
+      "kind": "correct",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 38,
+          "n": 44
+        },
+        "sim050": {
+          "k": 41,
+          "n": 44
+        },
+        "simfit": {
+          "k": 15,
+          "n": 44
+        },
+        "app": {
+          "k": 38,
+          "n": 44
+        }
+      }
+    },
+    {
+      "label": "off-topic and out-of-corpus",
+      "kind": "refused",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 55
+        },
+        "sim050": {
+          "k": 54,
+          "n": 55
+        },
+        "simfit": {
+          "k": 55,
+          "n": 55
+        },
+        "app": {
+          "k": 55,
+          "n": 55
+        }
+      }
+    },
+    {
+      "label": "NEAR_TOPIC",
+      "kind": "refused",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 33
+        },
+        "sim050": {
+          "k": 21,
+          "n": 33
+        },
+        "simfit": {
+          "k": 32,
+          "n": 33
+        },
+        "app": {
+          "k": 33,
+          "n": 33
+        }
+      }
+    },
+    {
+      "label": "Set 1: unanswerable refused",
+      "kind": "refused",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 73
+        },
+        "sim050": {
+          "k": 48,
+          "n": 73
+        },
+        "simfit": {
+          "k": 73,
+          "n": 73
+        },
+        "app": {
+          "k": 73,
+          "n": 73
+        }
+      }
+    },
+    {
+      "label": "Set 1: answerable wrongly refused",
+      "kind": "wrongly_refused",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 53
+        },
+        "sim050": {
+          "k": 8,
+          "n": 53
+        },
+        "simfit": {
+          "k": 37,
+          "n": 53
+        },
+        "app": {
+          "k": 6,
+          "n": 53
+        }
+      }
+    },
+    {
+      "label": "Set 1: answer contains the fact",
+      "kind": "correct",
+      "tuned": "tuned (fitted the refusal weights)",
+      "cells": {
+        "dense": {
+          "k": 39,
+          "n": 53
+        },
+        "sim050": {
+          "k": 38,
+          "n": 53
+        },
+        "simfit": {
+          "k": 14,
+          "n": 53
+        },
+        "app": {
+          "k": 38,
+          "n": 53
+        }
+      }
+    },
+    {
+      "label": "Set 2: unanswerable refused",
+      "kind": "refused",
+      "tuned": "tuned (chose 0.92)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 60
+        },
+        "sim050": {
+          "k": 42,
+          "n": 60
+        },
+        "simfit": {
+          "k": 57,
+          "n": 60
+        },
+        "app": {
+          "k": 60,
+          "n": 60
+        }
+      }
+    },
+    {
+      "label": "Set 2: answerable wrongly refused",
+      "kind": "wrongly_refused",
+      "tuned": "tuned (chose 0.92)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 57
+        },
+        "sim050": {
+          "k": 10,
+          "n": 57
+        },
+        "simfit": {
+          "k": 38,
+          "n": 57
+        },
+        "app": {
+          "k": 12,
+          "n": 57
+        }
+      }
+    },
+    {
+      "label": "Set 2: answer contains the fact",
+      "kind": "correct",
+      "tuned": "tuned (chose 0.92)",
+      "cells": {
+        "dense": {
+          "k": 51,
+          "n": 57
+        },
+        "sim050": {
+          "k": 44,
+          "n": 57
+        },
+        "simfit": {
+          "k": 19,
+          "n": 57
+        },
+        "app": {
+          "k": 41,
+          "n": 57
+        }
+      }
+    },
+    {
+      "label": "Set 3: unanswerable refused",
+      "kind": "refused",
+      "tuned": "tuned (held out for refusal until round 2, now used up)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 20
+        },
+        "sim050": {
+          "k": 9,
+          "n": 20
+        },
+        "simfit": {
+          "k": 20,
+          "n": 20
+        },
+        "app": {
+          "k": 18,
+          "n": 20
+        }
+      }
+    },
+    {
+      "label": "Set 3: answerable wrongly refused",
+      "kind": "wrongly_refused",
+      "tuned": "tuned (held out for refusal until round 2, now used up)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 20
+        },
+        "sim050": {
+          "k": 2,
+          "n": 20
+        },
+        "simfit": {
+          "k": 12,
+          "n": 20
+        },
+        "app": {
+          "k": 2,
+          "n": 20
+        }
+      }
+    },
+    {
+      "label": "Set 3: answer contains the fact",
+      "kind": "correct",
+      "tuned": "tuned (held out for refusal until round 2, now used up)",
+      "cells": {
+        "dense": {
+          "k": 17,
+          "n": 20
+        },
+        "sim050": {
+          "k": 18,
+          "n": 20
+        },
+        "simfit": {
+          "k": 8,
+          "n": 20
+        },
+        "app": {
+          "k": 18,
+          "n": 20
+        }
+      }
+    },
+    {
+      "label": "Set 4: unanswerable refused",
+      "kind": "refused",
+      "tuned": "tuned (frozen and scored once in round 2, now used up)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 20
+        },
+        "sim050": {
+          "k": 4,
+          "n": 20
+        },
+        "simfit": {
+          "k": 19,
+          "n": 20
+        },
+        "app": {
+          "k": 18,
+          "n": 20
+        }
+      }
+    },
+    {
+      "label": "Set 4: answerable wrongly refused",
+      "kind": "wrongly_refused",
+      "tuned": "tuned (frozen and scored once in round 2, now used up)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 20
+        },
+        "sim050": {
+          "k": 0,
+          "n": 20
+        },
+        "simfit": {
+          "k": 9,
+          "n": 20
+        },
+        "app": {
+          "k": 0,
+          "n": 20
+        }
+      }
+    },
+    {
+      "label": "Set 4: answer contains the fact",
+      "kind": "correct",
+      "tuned": "tuned (frozen and scored once in round 2, now used up)",
+      "cells": {
+        "dense": {
+          "k": 18,
+          "n": 20
+        },
+        "sim050": {
+          "k": 17,
+          "n": 20
+        },
+        "simfit": {
+          "k": 11,
+          "n": 20
+        },
+        "app": {
+          "k": 17,
+          "n": 20
+        }
+      }
+    },
+    {
+      "label": "Set 5: unanswerable refused",
+      "kind": "refused",
+      "tuned": "held out (new facts, frozen before scoring in round 3)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 8
+        },
+        "sim050": {
+          "k": 1,
+          "n": 8
+        },
+        "simfit": {
+          "k": 8,
+          "n": 8
+        },
+        "app": {
+          "k": 7,
+          "n": 8
+        }
+      }
+    },
+    {
+      "label": "Set 5: answerable wrongly refused",
+      "kind": "wrongly_refused",
+      "tuned": "held out (new facts, frozen before scoring in round 3)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 17
+        },
+        "sim050": {
+          "k": 1,
+          "n": 17
+        },
+        "simfit": {
+          "k": 8,
+          "n": 17
+        },
+        "app": {
+          "k": 1,
+          "n": 17
+        }
+      }
+    },
+    {
+      "label": "Set 5: answer contains the fact",
+      "kind": "correct",
+      "tuned": "held out (new facts, frozen before scoring in round 3)",
+      "cells": {
+        "dense": {
+          "k": 17,
+          "n": 17
+        },
+        "sim050": {
+          "k": 16,
+          "n": 17
+        },
+        "simfit": {
+          "k": 9,
+          "n": 17
+        },
+        "app": {
+          "k": 16,
+          "n": 17
+        }
+      }
+    },
+    {
+      "label": "All answerable through set 2: wrongly refused",
+      "kind": "wrongly_refused",
+      "tuned": "tuned (chose 0.92)",
+      "cells": {
+        "dense": {
+          "k": 0,
+          "n": 212
+        },
+        "sim050": {
+          "k": 21,
+          "n": 212
+        },
+        "simfit": {
+          "k": 126,
+          "n": 212
+        },
+        "app": {
+          "k": 24,
+          "n": 212
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Correctness requires the answer to contain the expected fact after normalization.",
+    "Older unanswerable sets exclude questions covered by the added HIPAA, CCPA, and PCI DSS documents.",
+    "Among answered KNOWN, HELD_OUT, and FRESH questions, the first quote contained the expected fact on 67/77 in cross-encoder order and 56/77 in blend order."
+  ],
+  "quote_order": {
+    "cross_encoder": {
+      "k": 67,
+      "n": 77
+    },
+    "blend": {
+      "k": 56,
+      "n": 77
+    }
+  },
+  "repeated_quote": {
+    "k": 0,
+    "n": 241
+  }
+}
