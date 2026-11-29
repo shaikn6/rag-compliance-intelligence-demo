@@ -10,13 +10,13 @@ import hashlib
 import hmac
 import os
 import pickle
-from pathlib import Path
-from typing import List, Tuple
 
 import faiss
 import numpy as np
 
 from rag.document_loader import DocumentChunk
+from pathlib import Path
+from typing import List, Tuple
 
 # Secret used to sign/verify the chunks pickle file. There is no usable default:
 # a baked-in key is public in source, so an attacker could forge a signature over a
@@ -33,6 +33,7 @@ def _require_hmac_key() -> bytes:
             "forge the signature and execute code on load()."
         )
     return _HMAC_KEY
+
 
 
 class VectorStore:

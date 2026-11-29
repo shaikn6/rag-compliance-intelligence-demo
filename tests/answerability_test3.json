@@ -1,0 +1,222 @@
+[
+ {
+  "q": "How many calendar days does the compliance team have to file a SAR with FinCEN after detecting suspicious activity?",
+  "answerable": true,
+  "expected": "30 calendar days",
+  "split": "test3"
+ },
+ {
+  "q": "Which FinCEN form is used for currency transaction reports?",
+  "answerable": true,
+  "expected": "Form 112",
+  "split": "test3"
+ },
+ {
+  "q": "How quickly must a blocked transaction that matches a sanctions list be reported to OFAC?",
+  "answerable": true,
+  "expected": "10 business days",
+  "split": "test3"
+ },
+ {
+  "q": "At what ownership percentage must beneficial owners be identified for enhanced due diligence customers?",
+  "answerable": true,
+  "expected": "25%",
+  "split": "test3"
+ },
+ {
+  "q": "How soon after detection must a personal data breach be escalated to the DPO?",
+  "answerable": true,
+  "expected": "4 hours",
+  "split": "test3"
+ },
+ {
+  "q": "In what kind of format can data subjects receive their data under the portability right?",
+  "answerable": true,
+  "expected": "machine-readable",
+  "split": "test3"
+ },
+ {
+  "q": "Which court ruling made transfer impact assessments necessary before relying on standard contractual clauses?",
+  "answerable": true,
+  "expected": "Schrems II",
+  "split": "test3"
+ },
+ {
+  "q": "On what date did the GDPR become enforceable?",
+  "answerable": true,
+  "expected": "May 25, 2018",
+  "split": "test3"
+ },
+ {
+  "q": "Which SOX section requires the external auditor to attest to management's ICFR assessment?",
+  "answerable": true,
+  "expected": "404b",
+  "split": "test3"
+ },
+ {
+  "q": "How many components make up the COSO internal control framework?",
+  "answerable": true,
+  "expected": "five",
+  "split": "test3"
+ },
+ {
+  "q": "Who must approve manual top-side adjustments to the books?",
+  "answerable": true,
+  "expected": "CFO",
+  "split": "test3"
+ },
+ {
+  "q": "A health data breach affects 800 residents of one state. Which outlets must the covered entity notify besides the individuals?",
+  "answerable": true,
+  "expected": "media",
+  "split": "test3"
+ },
+ {
+  "q": "Which HHS office enforces HIPAA?",
+  "answerable": true,
+  "expected": "Office for Civil Rights",
+  "split": "test3"
+ },
+ {
+  "q": "How long does a covered entity have to act on a patient's request to get a copy of their health records?",
+  "answerable": true,
+  "expected": "30 days",
+  "split": "test3"
+ },
+ {
+  "q": "What is the largest administrative fine the CCPA allows for an intentional violation?",
+  "answerable": true,
+  "expected": "7,500",
+  "split": "test3"
+ },
+ {
+  "q": "Above what annual gross revenue does a for-profit business fall under the CCPA?",
+  "answerable": true,
+  "expected": "25 million",
+  "split": "test3"
+ },
+ {
+  "q": "What is the most a consumer can recover in statutory damages per incident after a breach of nonencrypted personal information in California?",
+  "answerable": true,
+  "expected": "750 dollars",
+  "split": "test3"
+ },
+ {
+  "q": "When a card number is displayed, which digits may be shown to staff without a business need to see more?",
+  "answerable": true,
+  "expected": "first six and last four",
+  "split": "test3"
+ },
+ {
+  "q": "Who completes a Report on Compliance for PCI DSS validation?",
+  "answerable": true,
+  "expected": "Qualified Security Assessor",
+  "split": "test3"
+ },
+ {
+  "q": "May a merchant keep the CVV2 code after authorization if it encrypts it?",
+  "answerable": true,
+  "expected": "must not be stored",
+  "split": "test3"
+ },
+ {
+  "q": "How many days does a business have to notify affected Texas residents of a data breach under Texas law?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What is the dollar amount of the HIPAA civil penalty per violation for willful neglect that is not corrected?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What does 42 CFR Part 2 require before disclosing substance use disorder treatment records?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "How does the California Delete Act let consumers ask every data broker to delete their data at once?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What does HITRUST certification require from a healthcare vendor?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What limits does the Federal Reserve's Regulation W place on a bank's transactions with its affiliates?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What does the FTC Health Breach Notification Rule require from makers of health apps?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What must a written information security program contain under Massachusetts regulation 201 CMR 17.00?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What consent does Washington's My Health My Data Act require before collecting consumer health data?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What consent does the Telephone Consumer Protection Act require for autodialed marketing calls?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "How many business days does CAN-SPAM give a sender to honor an unsubscribe request?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "How long must audit log history be retained under PCI DSS?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "How many days does a SOX whistleblower have to file a retaliation complaint with OSHA?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What does the EU Corporate Sustainability Reporting Directive require companies to disclose?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "How long must auditors keep their audit workpapers under the Sarbanes-Oxley Act?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What records must a bank keep when it sells money orders for cash between 3,000 and 10,000 dollars?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What is the maximum GDPR fine as a percentage of worldwide annual turnover?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "How many years must HIPAA compliance documentation such as policies be retained?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "What must a bank do when it receives a FinCEN information request under section 314(a) of the USA PATRIOT Act?",
+  "answerable": false,
+  "split": "test3"
+ },
+ {
+  "q": "Must a business honor a Global Privacy Control browser signal as an opt-out request under the CCPA?",
+  "answerable": false,
+  "split": "test3"
+ }
+]

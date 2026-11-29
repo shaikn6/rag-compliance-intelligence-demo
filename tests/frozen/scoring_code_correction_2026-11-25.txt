@@ -1,0 +1,61 @@
+Correction note, 2026-11-25 (added after the round-2 release; scoring_code.sha256.txt is left as written)
+
+What does not match
+- tests/frozen/scoring_code.sha256.txt (frozen 2026-11-25T07:22:17Z) lists
+  fa48ffdd41d07e78351666f165fd31c155eb86a3adc77a38558e5c8566247b90 for tests/evaluate_llm.py.
+  The file published with the results (Space commit 704089b) hashes to
+  263f986d45090b13ba64d90e72ba6fa96d90b56c344775ff60839c1991abe6d4, and the one in Space commit a334087 to
+  0a5551ec3edf6c196acda3c0bd6d7271aa32e0544eef637d3b005c801662769c. Every other file in that manifest matches.
+
+The frozen version
+- tests/frozen/evaluate_llm_scoring_pass.py is the exact file the scoring job ran (sha256 fa48ffdd...7b90).
+  It was recovered from the code archive the scoring job downloaded:
+  9mark9/push10-scratch, rag-compliance-intelligence-demo/wc/score-1795591337.tar.gz, uploaded in commit
+  86aab6410b12e5280bc132944837c9df4d4ae360 at 2026-11-25T07:22:19Z. All 12 files of the manifest in that archive
+  match the manifest, and the archive holds the same manifest file byte for byte.
+- The job's first answer rows reached the same dataset at 2026-11-25T07:28:06Z (out/score/llm_rows_own.jsonl,
+  commit dc310816a); out/score/llm_rows_own.jsonl, judge_rows.jsonl and obliqa_llm_rows.jsonl there are byte-identical
+  to tests/llm_rows_own.jsonl, tests/judge_rows.jsonl and tests/obliqa_llm_rows.jsonl.
+
+What changed, and whether results could be affected
+- Both later edits are inside summarize(), which only turns the stored rows into tests/llm_results.json; the
+  functions that produced and scored the rows (own, obliqa, strip, mode_metrics, refused, judge_check and the
+  rest) are unchanged. Change 1 (fa48ff -> 263f98, before the round-2 release) reworded the CPU-latency note
+  and added a note listing fallback reasons. Change 2 (263f98 -> 0a5551) appended "then used to choose the
+  default mode" to three set labels. No scored number can change; tests/test_rag.py re-runs the frozen
+  summarize() on the stored rows and checks that every metric it produces equals tests/llm_results.json.
+- Round 3 changes summarize() again (more reported counts, a paired test, corrected hardware labels); the
+  current hashes are in tests/frozen/current_code.sha256.txt and are checked by tests/test_rag.py.
+
+Diff 1, frozen (fa48ff) -> Space commit 704089b (263f98):
+@@ -315,9 +315,13 @@
+         "RIRAG paper (arXiv 2409.05677, Table 5), BM25 + GPT-4 on the full ObliQA test split: "
+         "Es 0.308, Cs 0.123 (different retrieval, all 2,786 questions).",
+         *([f"Language-model latency on {latency_cpu['hardware']} ({latency_cpu['questions']}): median "
+-           f"{latency_cpu['median']} s, max {latency_cpu['max']} s, n={latency_cpu['n']}; passage-based fallback "
+-           f"after the 60 s budget {latency_cpu['fallback']['k']}/{latency_cpu['fallback']['n']}."] if cpu_rows else
++           f"{latency_cpu['median']} s, max {latency_cpu['max']} s, n={latency_cpu['n']}; fell back to the "
++           f"passage-based answer {latency_cpu['fallback']['k']}/{latency_cpu['fallback']['n']} "
++           f"(reasons: {', '.join(sorted({r['fallback_reason'] for r in cpu_rows if r['fallback_reason']})) or 'none'})."] if cpu_rows else
+           ["Language-model latency on the free CPU: not yet measured."]),
++        "Fallback reasons in the table rows: " + (", ".join(sorted({
++            r["fallback_reason"] for r in own_rows + obliqa_rows if r["mode"] == "llm" and r["fallback_reason"]
++        })) or "none") + "; a fallback answer is the passage-based answer and is scored as shown.",
+         "Accuracy rows were generated on a GPU in float32; the Space answers on CPU, so its fallback rate "
+         "and latency are the CPU figures above, not the GPU ones in the table.",
+         "Latency is wall time of RAGPipeline.query with the model loaded on HF Jobs "
+
+Diff 2, Space commit 704089b (263f98) -> Space commit a334087 (0a5551):
+@@ -282,9 +282,9 @@
+         if judgment is not None:
+             row.update(judge_fields(judgment))
+     sets = (
+-        ("Set 3", "Set 3", "in-house, held out for refusal; scored once in each mode"),
+-        ("Set 4", "Set 4", "in-house, new facts, frozen before scoring; scored once"),
+-        (FULL, "ObliQA test sample", "public, 100 seeded test questions; retrieval on test seen before, answers scored once"),
++        ("Set 3", "Set 3", "in-house, held out for refusal; scored once in each mode; then used to choose the default mode"),
++        ("Set 4", "Set 4", "in-house, new facts, frozen before scoring; scored once; then used to choose the default mode"),
++        (FULL, "ObliQA test sample", "public, 100 seeded test questions; retrieval on test seen before, answers scored once; then used to choose the default mode"),
+         (HOLDOUT, "ObliQA hold-out (gold documents removed)", "public, 40 seeded hold-out questions; scored once"),
+     )
+     cpu_rows = read_rows(args.latency_rows) if args.latency_rows.exists() else []

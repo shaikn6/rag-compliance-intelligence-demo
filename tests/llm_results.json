@@ -1,0 +1,353 @@
+{
+  "sets": [
+    {
+      "label": "Set 3",
+      "status": "in-house, held out for refusal; scored once in each mode; then used to choose the default mode",
+      "modes": {
+        "extractive": {
+          "invented_number": {
+            "k": 0,
+            "n": 20
+          },
+          "latency_s": {
+            "min": 1.4,
+            "median": 1.6,
+            "p90": 1.8,
+            "max": 3.1,
+            "n": 20
+          },
+          "correct": {
+            "k": 18,
+            "n": 20
+          },
+          "section_cited": {
+            "k": 18,
+            "n": 18
+          },
+          "wrongly_refused": {
+            "k": 2,
+            "n": 20
+          },
+          "refused_unanswerable": {
+            "k": 18,
+            "n": 20
+          }
+        },
+        "llm": {
+          "invented_number": {
+            "k": 0,
+            "n": 20
+          },
+          "latency_s": {
+            "min": 1.7,
+            "median": 2.3,
+            "p90": 2.8,
+            "max": 3.0,
+            "n": 20
+          },
+          "correct": {
+            "k": 17,
+            "n": 20
+          },
+          "section_cited": {
+            "k": 18,
+            "n": 18
+          },
+          "wrongly_refused": {
+            "k": 2,
+            "n": 20
+          },
+          "refused_unanswerable": {
+            "k": 18,
+            "n": 20
+          },
+          "self_refused": {
+            "k": 0,
+            "n": 40
+          },
+          "fallback": {
+            "k": 4,
+            "n": 20
+          }
+        }
+      }
+    },
+    {
+      "label": "Set 4",
+      "status": "in-house, new facts, frozen before scoring; scored once; then used to choose the default mode",
+      "modes": {
+        "extractive": {
+          "invented_number": {
+            "k": 0,
+            "n": 22
+          },
+          "latency_s": {
+            "min": 1.4,
+            "median": 1.5,
+            "p90": 1.7,
+            "max": 1.9,
+            "n": 22
+          },
+          "correct": {
+            "k": 19,
+            "n": 20
+          },
+          "section_cited": {
+            "k": 18,
+            "n": 19
+          },
+          "wrongly_refused": {
+            "k": 0,
+            "n": 20
+          },
+          "refused_unanswerable": {
+            "k": 18,
+            "n": 20
+          }
+        },
+        "llm": {
+          "invented_number": {
+            "k": 0,
+            "n": 22
+          },
+          "latency_s": {
+            "min": 1.5,
+            "median": 2.2,
+            "p90": 2.9,
+            "max": 4.4,
+            "n": 22
+          },
+          "correct": {
+            "k": 19,
+            "n": 20
+          },
+          "section_cited": {
+            "k": 19,
+            "n": 19
+          },
+          "wrongly_refused": {
+            "k": 0,
+            "n": 20
+          },
+          "refused_unanswerable": {
+            "k": 18,
+            "n": 20
+          },
+          "self_refused": {
+            "k": 0,
+            "n": 40
+          },
+          "fallback": {
+            "k": 5,
+            "n": 22
+          }
+        }
+      }
+    },
+    {
+      "label": "ObliQA test sample",
+      "status": "public, 100 seeded test questions; retrieval on test seen before, answers scored once; then used to choose the default mode",
+      "modes": {
+        "extractive": {
+          "invented_number": {
+            "k": 0,
+            "n": 87
+          },
+          "latency_s": {
+            "min": 0.1,
+            "median": 0.1,
+            "p90": 0.2,
+            "max": 0.3,
+            "n": 87
+          },
+          "wrongly_refused": {
+            "k": 13,
+            "n": 100
+          },
+          "judge_correct": {
+            "k": 60,
+            "n": 100
+          },
+          "judge_partial": {
+            "k": 25,
+            "n": 100
+          },
+          "judge_incorrect": {
+            "k": 2,
+            "n": 100
+          }
+        },
+        "llm": {
+          "invented_number": {
+            "k": 7,
+            "n": 87
+          },
+          "latency_s": {
+            "min": 0.3,
+            "median": 2.4,
+            "p90": 3.3,
+            "max": 3.5,
+            "n": 87
+          },
+          "wrongly_refused": {
+            "k": 15,
+            "n": 100
+          },
+          "judge_correct": {
+            "k": 65,
+            "n": 100
+          },
+          "judge_partial": {
+            "k": 13,
+            "n": 100
+          },
+          "judge_incorrect": {
+            "k": 7,
+            "n": 100
+          },
+          "self_refused": {
+            "k": 2,
+            "n": 100
+          },
+          "fallback": {
+            "k": 11,
+            "n": 87
+          }
+        }
+      }
+    },
+    {
+      "label": "ObliQA hold-out (gold documents removed)",
+      "status": "public, 40 seeded hold-out questions; scored once",
+      "modes": {
+        "extractive": {
+          "invented_number": {
+            "k": 0,
+            "n": 17
+          },
+          "latency_s": {
+            "min": 0.1,
+            "median": 0.1,
+            "p90": 0.3,
+            "max": 6.5,
+            "n": 17
+          },
+          "refused_unanswerable": {
+            "k": 23,
+            "n": 40
+          }
+        },
+        "llm": {
+          "invented_number": {
+            "k": 2,
+            "n": 17
+          },
+          "latency_s": {
+            "min": 0.3,
+            "median": 3.1,
+            "p90": 3.3,
+            "max": 3.5,
+            "n": 17
+          },
+          "refused_unanswerable": {
+            "k": 24,
+            "n": 40
+          },
+          "self_refused": {
+            "k": 1,
+            "n": 40
+          },
+          "fallback": {
+            "k": 2,
+            "n": 17
+          }
+        }
+      }
+    }
+  ],
+  "hardware": {
+    "own_sets": "l4x1 (answer model on the GPU in float32, embedder and cross-encoder on the CPU)",
+    "obliqa": "l4x1 (answer model, embedder and cross-encoder on the GPU)"
+  },
+  "latency_cpu": {
+    "hardware": "cpu-basic (2 vCPU, the free Space hardware)",
+    "min": 5.5,
+    "median": 9.9,
+    "p90": 14.1,
+    "max": 20.8,
+    "n": 29,
+    "fallback": {
+      "k": 9,
+      "n": 29
+    },
+    "questions": "the first 30 of the 58 KNOWN + HELD_OUT questions in tests/eval_set.py (tuned questions)"
+  },
+  "judge_check": {
+    "n": 74,
+    "agree": 73,
+    "accuracy": 0.9864864864864865,
+    "kappa": 0.7932960893854749
+  },
+  "repass_partial": {
+    "extractive": {
+      "Es": {
+        "value": 0.7502589293330965,
+        "ci95": [
+          0.7170205082130972,
+          0.778966321831023
+        ],
+        "n": 87
+      },
+      "Cs": {
+        "value": 0.4273087740547498,
+        "ci95": [
+          0.3729911214316093,
+          0.4827392483746808
+        ],
+        "n": 87
+      }
+    },
+    "llm": {
+      "Es": {
+        "value": 0.5561463714676553,
+        "ci95": [
+          0.4833445340285737,
+          0.6263396692659218
+        ],
+        "n": 85
+      },
+      "Cs": {
+        "value": 0.3396775478154521,
+        "ci95": [
+          0.2720192731753844,
+          0.40963494319583665
+        ],
+        "n": 85
+      }
+    },
+    "paired": {
+      "extractive": {
+        "Es": 0.7569015293451501,
+        "Cs": 0.4319417006438415
+      },
+      "llm": {
+        "Es": 0.5561463714676553,
+        "Cs": 0.3396775478154521
+      }
+    },
+    "paired_n": 85
+  },
+  "notes": [
+    "Judge checkpoint: microsoft/Phi-3.5-mini-instruct at revision 2fe192450127e6a83f7441aef6e3ca586c338b77.",
+    "Own-set judge check: agreement 73/74, accuracy 0.986, Cohen's kappa 0.793.",
+    "ObliQA RePASs partial metrics (extractive): Es 0.750 (95% CI 0.717\u20130.779, n=87), Cs 0.427 (95% CI 0.373\u20130.483, n=87).",
+    "ObliQA RePASs partial metrics (llm): Es 0.556 (95% CI 0.483\u20130.626, n=85), Cs 0.340 (95% CI 0.272\u20130.410, n=85).",
+    "Paired on the same 100 ObliQA questions, the judge rated 12 answers correct only in language-model mode and 7 only in extractive mode (exact McNemar p = 0.36): no significant difference. It rated 7 language-model answers and 2 extractive answers INCORRECT.",
+    "The two RePASs rows above are not paired (each mode is averaged over its own answered questions). On the 85 questions both modes answered: Es 0.757 extractive vs 0.556 language model, Cs 0.432 vs 0.340. Higher Es and lower Cs are better; both modes' Cs is far worse than the 0.123 published below. Quoting retrieved text verbatim raises Es by construction, so Es does not show the extractive answers are more correct.",
+    "RIRAG paper (arXiv 2409.05677, Table 5), BM25 + GPT-4 on the full ObliQA test split: Es 0.308, Cs 0.123 (different retrieval, all 2,786 questions).",
+    "Language-model latency on cpu-basic (2 vCPU, the free Space hardware) (the first 30 of the 58 KNOWN + HELD_OUT questions in tests/eval_set.py (tuned questions)): median 9.9 s, max 20.8 s, n=29 answered; fell back to the passage-based answer 9/29 (reasons: returned only a passage number).",
+    "Fallback reasons in the table rows: returned only a passage number; a fallback answer is the passage-based answer and is scored as shown.",
+    "Accuracy rows were generated on HF Jobs l4x1 (answer model on the GPU in float32, embedder and cross-encoder on the CPU) for the own sets and l4x1 (answer model, embedder and cross-encoder on the GPU) for ObliQA. The Space answers on CPU, so its fallback rate and latency are the CPU figures above. The job latencies in tests/llm_results.json are not comparable with each other: the extractive median was 1.5 s on set 4 (embedder and cross-encoder on the CPU) and 0.1 s on ObliQA (on the GPU).",
+    "The extractive answers in this table come from the round-2 quote selection; round 3 changed it (see the quote-selection table), so the extractive rows here are not the current app's answers."
+  ]
+}

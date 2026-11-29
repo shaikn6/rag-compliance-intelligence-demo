@@ -1,0 +1,5 @@
+2458c8a8ba56df5849a1889ad9c3a5c03464e6cfb9a0659abc173460f5cc55f8  tests/answerability_test5.json
+size_bytes 5779
+frozen_utc 2026-11-25T09:51:17Z
+status in-house, 17 answerable + 8 unanswerable on facts no earlier set asks; frozen before any model or scorer was run on it
+scratch_commit 9mark9/push10-scratch@60efadb2b929d8c925927ef4683481f8f4d5e4aa 2026-11-25T09:51:17Z (this file without this line, at rag-compliance-intelligence-demo/frozen/answerability_test5.sha256.txt)

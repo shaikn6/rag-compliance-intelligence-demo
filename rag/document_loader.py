@@ -13,6 +13,8 @@ from pathlib import Path
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
+from rag import MODEL_REVISIONS
+
 
 @dataclass
 class DocumentChunk:
@@ -39,7 +41,7 @@ class DocumentLoader:
     chunk using a sentence-transformer model.
     """
 
-    DEFAULT_MODEL = "all-MiniLM-L6-v2"
+    DEFAULT_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
     CHUNK_SIZE_WORDS = 200
     OVERLAP_WORDS = 40
 
@@ -147,7 +149,9 @@ class DocumentLoader:
 
         texts = [c.text for c in chunks]
         if self._model is None:
-            self._model = SentenceTransformer(self._model_name)
+            self._model = SentenceTransformer(
+                self._model_name, revision=MODEL_REVISIONS.get(self._model_name)
+            )
         embeddings: np.ndarray = self._model.encode(
             texts,
             normalize_embeddings=True,

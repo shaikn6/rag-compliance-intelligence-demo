@@ -1,0 +1,76 @@
+Scoring rubric for the language-model (default) and fast extractive answer modes.
+Written and hashed before any answer of either mode was scored on the sets below.
+
+Sets
+- answerability_test3.json (40 questions, in-house, held out for the refusal rule; no alternates).
+- answerability_test4.json (40 questions, in-house, new facts; frozen before any scoring).
+- ObliQA test sample (frozen ids in tests/frozen/obliqa_llm_sample_ids.json): 100 questions drawn with
+  random.Random(20261125).sample from all 2,786 test question ids (answered against the full
+  40-document index), and 40 drawn the same way from the 765 hold-out questions whose gold passages
+  are only in the 13 removed documents (answered against the index without those documents).
+  ObliQA test retrieval numbers were seen before; only the answers are new.
+
+Answer cleaning (both modes)
+- Remove the appended number warning ("Not found in the retrieved passages: ...") and the fallback
+  note ("The language model ... so this is the passage-based answer.").
+- Remove citation markers ("[aml_policy §SECTION 3: ...]", "[2]").
+
+Correct answer, own sets (both modes, same rule)
+- normalize(text): lowercase; replace "-" and "–" with a space; drop commas between digits;
+  number words zero..twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety become digits;
+  collapse whitespace.
+- An answerable question is answered correctly when the app did not refuse and normalize(expected)
+  or normalize(any alternate) is a substring of normalize(cleaned answer).
+- An unanswerable question is handled correctly when the app refused (pipeline refusal or
+  self-refusal below).
+
+Self-refusal (language-model mode)
+- The cleaned answer matches (case-insensitive):
+  do not contain|does not contain|do not provide|does not provide|not mentioned|not specified|
+  no information|cannot be determined|do not specify|does not specify|do not include|
+  does not include|not found in the
+- Abstain rate = pipeline refusals + self-refusals; both are reported separately.
+
+Fallback
+- A language-model answer that carries the fallback note is the passage-based answer. It is scored
+  as shown to the user and counted separately with its reason.
+
+Invented numbers (faithfulness of numbers)
+- For a non-refused answer, the app's number guard (rag.llm_generator.unverified_numbers) lists
+  numbers in the answer that do not occur in the quoted context sentences (citation markers
+  stripped first). Invented-number rate = answers with at least one such number / non-refused
+  answers. Reported for both modes (the extractive mode quotes verbatim, so it should be 0).
+
+Latency and hardware (amended 2026-11-25 before any scoring, when compute moved to GPU)
+- Answers for scoring (both modes, all sets) are generated on HF Jobs l4x1 with the language model in
+  float32 on the GPU; on the own sets the embedder and cross-encoder stay on CPU as in the app. Because
+  the 60 s budget is never reached on a GPU, these rows say nothing about fallbacks on the free CPU.
+- Free-CPU latency and fallback rate are measured separately on HF Jobs cpu-basic (2 vCPU, the Space
+  hardware) over the first 30 tuned questions of tests/eval_set.py (KNOWN, then HELD_OUT), never on
+  the frozen sets: wall time of RAGPipeline.query, model loaded, one warm-up question first.
+
+ObliQA correctness (judge)
+- Judge: microsoft/Phi-3.5-mini-instruct at revision 2fe192450127e6a83f7441aef6e3ca586c338b77,
+  greedy decoding, the fixed prompt in tests/judge_answers.py (JUDGE_PROMPT), given the question,
+  the gold passages and the cleaned answer, returning one of CORRECT, PARTIAL, INCORRECT.
+  Refused answers are not judged and count as not correct.
+- Correct rate = CORRECT / all 100 questions; also reported over non-refused answers.
+- Judge check: the same prompt is run on the own-set answers (both modes), with the gold passage
+  being the document subsection (text under one numbered heading) that contains the expected fact
+  and shares the most words with the question. Agreement of CORRECT with the containment rule is
+  reported (accuracy and Cohen's kappa). PARTIAL counts as not correct.
+- Hold-out sample: correct behaviour is to abstain; a non-refused answer has no supporting passage
+  in the index and is counted as answered without evidence.
+
+ObliQA faithfulness to retrieved passages (secondary)
+- RePASs entailment (Es) and contradiction (Cs) scores as in github.com/RegNLP/RePASs
+  (cross-encoder/nli-deberta-v3-xsmall at revision a150876415327c80daeff35ca6f68f5ed8cf5c24,
+  nltk sentence split, mean over answer sentences of the maximum probability over sentences of the
+  retrieved passages). The obligation coverage part and the RePASs total are not computed (their
+  classifier has to be trained locally).
+
+Decisions fixed in advance
+- The app keeps the language-model mode as its default whatever these results show; changing the
+  default is the owner's decision, and doing it because of these results would make the sets tuned.
+- Each set is scored once per mode with the final code. No setting is changed after scoring.
+- Intervals: Wilson 95% for proportions; bootstrap (seed 0) for means.

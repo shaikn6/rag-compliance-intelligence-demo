@@ -1,0 +1,4 @@
+edb9ea6b55c5425e0619472e8c9f915ceab044abd3be039493a54f2b431b57f6  tests/frozen/llm_eval_rubric.txt
+size_bytes 5149
+frozen_utc 2026-11-25T07:00:13Z
+status frozen before any model or scorer was run on it; amended once at this time (hardware section) before any scoring, first version 25978e18a7588c53fa4e2cd81afe74a559e4e1db5bb695852377d3da5c70555a at 2026-11-25T06:18:39Z

@@ -16,6 +16,7 @@ import numpy as np
 from rank_bm25 import BM25Okapi
 from sentence_transformers import CrossEncoder, SentenceTransformer
 
+from rag import MODEL_REVISIONS
 from rag.document_loader import DocumentChunk
 from rag.vector_store import VectorStore
 
@@ -30,7 +31,7 @@ RERANK_MODEL = "cross-encoder/ms-marco-MiniLM-L-12-v2"
 @lru_cache(maxsize=1)
 def _reranker() -> CrossEncoder:
     """One shared copy: the app runs two pipelines over the same documents."""
-    return CrossEncoder(RERANK_MODEL, max_length=512)
+    return CrossEncoder(RERANK_MODEL, max_length=512, revision=MODEL_REVISIONS.get(RERANK_MODEL))
 
 _STOPWORDS = set(
     "a an and are as at be by can do does for from has have how i in is it its many "
@@ -126,7 +127,7 @@ class Retriever:
     sentence inside each returned chunk the same way.
     """
 
-    DEFAULT_MODEL = "all-MiniLM-L6-v2"
+    DEFAULT_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
     def __init__(
         self,
@@ -140,7 +141,9 @@ class Retriever:
 
     def _encode(self, texts: List[str]) -> np.ndarray:
         if self._model is None:
-            self._model = SentenceTransformer(self._model_name)
+            self._model = SentenceTransformer(
+                self._model_name, revision=MODEL_REVISIONS.get(self._model_name)
+            )
         return self._model.encode(
             texts, normalize_embeddings=True, show_progress_bar=False, batch_size=64
         )
