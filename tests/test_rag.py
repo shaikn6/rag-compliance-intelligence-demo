@@ -142,6 +142,32 @@ def test_dedupe_keeps_the_complete_sentence(monkeypatch):
     assert [quote for quote in quotes if quote] == [full, unrelated]
 
 
+def test_quoted_chunks_share_one_citation(monkeypatch):
+    section = "SECTION 4: REPORTING"
+    quotes = ["The compliance team reviews SARs.", "Records must be retained for five years."]
+    results = []
+    for i, quote in enumerate(quotes):
+        chunk = DocumentChunk(str(i), quote, "aml_policy", section, 0, len(quote))
+        results.append(RetrievalResult(
+            chunk, 0.5, chunk.source_doc, section,
+            sentences=[(1.0 - i * 0.1, quote, 0.5, section)],
+        ))
+
+    class StubReranker:
+        def predict(self, pairs, show_progress_bar=False):
+            return np.array([3.0, 2.0])
+
+    monkeypatch.setattr(generator, "_reranker", StubReranker)
+    r = generator.MockGenerator().generate("What are the reporting rules?", results)
+    assert r.quoted_chunk_ids == ["0", "1"]
+    assert len(r.citations) == 1
+    assert r.citations == [generator.Citation(
+        marker=f"[aml_policy §{section}]", source_doc="aml_policy", section=section,
+        score=0.5, excerpt=quotes[0], chunk_id="0",
+    )]
+    assert r.answer == f"{quotes[0]} [aml_policy §{section}] {quotes[1]} [aml_policy §{section}]."
+
+
 def test_unknown_names_abstain(pipeline):
     # FINRA is not in the corpus; the name check must catch it (HIPAA now is in the corpus).
     r = pipeline.query("What are the FINRA rules for broker-dealers?")

@@ -165,6 +165,7 @@ class LLMGenerator:
                 )
 
         cited = {}
+        quoted_chunk_ids = {}
         dropped = False
 
         def replace_group(match: re.Match[str]) -> str:
@@ -173,6 +174,7 @@ class LLMGenerator:
             for number in dict.fromkeys(map(int, match[1].split(","))):
                 if 1 <= number <= len(markers):
                     marker = markers[number - 1]
+                    quoted_chunk_ids[used[number - 1][1].chunk.chunk_id] = None
                     group[marker] = None
                     cited[marker] = citations[marker]
                 else:
@@ -186,6 +188,7 @@ class LLMGenerator:
         return GeneratedAnswer(
             question=question, answer=text, citations=list((cited or citations).values()),
             confidence=round(confidence, 4), unverified=unverified,
+            quoted_chunk_ids=list(quoted_chunk_ids or dict.fromkeys(r.chunk.chunk_id for _, r, _, _ in used)),
         )
 
     def _complete(self, messages, max_time) -> tuple[str, bool]:

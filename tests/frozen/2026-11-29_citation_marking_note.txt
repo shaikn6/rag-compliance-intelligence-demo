@@ -1,0 +1,14 @@
+Date: 2026-11-29. Passage marking in the app: code change, no change to any answer.
+
+Problem: the citation list is deduplicated by marker text. When two quoted sentences come from different retrieved
+passages that share a source section, only the first passage was recorded, so the app did not mark the other passage
+as quoted. Measured on the code before the change: in 29 of 258 answered runs (every bundled question, normal and
+forced answer mode) a quoted passage was missing from the marking.
+
+Change: GeneratedAnswer and QueryResponse carry a new list, quoted_chunk_ids, with every passage a quote came from.
+The app marks passages from that list. Files: rag/generator.py, rag/llm_generator.py, rag/pipeline.py (new field),
+app.py (marking), tests/test_rag.py (regression test), README.md (one limitation line).
+tests/frozen/current_code.sha256.txt lists the new hashes of the three rag/ files. Earlier freeze files are not edited.
+
+Check that no result moved: all 350 query runs of the bundled question sets were repeated before and after the change.
+The SHA-1 of the answer text, of the marker list, and the number of citations were identical in all 350 runs.

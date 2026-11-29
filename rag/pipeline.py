@@ -41,6 +41,7 @@ class QueryResponse:
     best_similarity: float = 0.0
     fallback_reason: Optional[str] = None
     unverified: List[str] = field(default_factory=list)
+    quoted_chunk_ids: List[str] = field(default_factory=list)
 
     def __repr__(self) -> str:  # pragma: no cover
         return (
@@ -187,6 +188,7 @@ class RAGPipeline:
             best_similarity=best,
             fallback_reason=generated.fallback_reason,
             unverified=generated.unverified,
+            quoted_chunk_ids=generated.quoted_chunk_ids,
         )
 
     @classmethod
