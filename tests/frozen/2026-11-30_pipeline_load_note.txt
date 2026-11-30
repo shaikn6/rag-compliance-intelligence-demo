@@ -1,0 +1,4 @@
+Date: 2026-11-30. RAGPipeline.load() now builds its Retriever with the pipeline's own embedding model instead of the default model.
+Behaviour of query(), retrieval, answerability and generation is unchanged: the evaluations never call load(), and the default-model pipelines they use are unaffected.
+Earlier freeze files are not edited; hashes in them describe the files at freeze time. The current manifest (current_code.sha256.txt) was updated for rag/pipeline.py.
+Files changed: rag/pipeline.py (remember model_name; use it in load()), tests/test_rag.py (regression test).

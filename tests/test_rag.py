@@ -367,3 +367,20 @@ def test_number_guard_flags_fabricated_numbers():
 
     context = "[1] The SAR must be filed within 30 calendar days."
     assert unverified_numbers("File within 3 days [1].", context) == ["3"]
+
+
+def test_load_keeps_the_pipelines_embedding_model(tmp_path, monkeypatch):
+    """A loaded store must be queried with the model the pipeline embeds with, not the default."""
+    import rag.vector_store as vector_store
+    from rag.pipeline import RAGPipeline
+
+    monkeypatch.setattr(vector_store, "_HMAC_KEY", b"test-key")
+    model = "sentence-transformers/paraphrase-MiniLM-L3-v2"
+    pipe = RAGPipeline(model_name=model)
+    pipe.index_chunks([DocumentChunk("c0", "text", "doc", "General", 0, 4, embedding=np.ones(384, dtype=np.float32))])
+    pipe.save(tmp_path)
+
+    pipe.load(tmp_path)
+
+    assert pipe.index_size == 1
+    assert pipe._retriever._model_name == model

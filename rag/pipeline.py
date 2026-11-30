@@ -88,6 +88,7 @@ class RAGPipeline:
         generator: Optional[MockGenerator] = None,
     ) -> None:
         self._top_k = top_k
+        self._model_name = model_name
         self._store = vector_store or VectorStore(dim=EMBEDDING_DIM)
         self._loader = loader or DocumentLoader(model_name=model_name)
         self._retriever = retriever or Retriever(self._store, model_name=model_name)
@@ -208,7 +209,7 @@ class RAGPipeline:
     def load(self, path: str | Path) -> None:
         """Load a previously saved vector store from *path*."""
         self._store = VectorStore.load(path)
-        self._retriever = Retriever(self._store)
+        self._retriever = Retriever(self._store, model_name=self._model_name)
 
     # ------------------------------------------------------------------
     # Introspection
