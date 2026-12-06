@@ -185,10 +185,15 @@ class LLMGenerator:
         if dropped:
             text += "\n\n_The answer cited a passage number that was not provided; it was removed._"
         confidence = sum(sim for sim, _, _, _ in used) / len(used)
+        if not cited:
+            text += (
+                "\n\n_The model's answer did not cite any of the provided passages, "
+                "so none are marked as grounding it._"
+            )
         return GeneratedAnswer(
-            question=question, answer=text, citations=list((cited or citations).values()),
+            question=question, answer=text, citations=list(cited.values()),
             confidence=round(confidence, 4), unverified=unverified,
-            quoted_chunk_ids=list(quoted_chunk_ids or dict.fromkeys(r.chunk.chunk_id for _, r, _, _ in used)),
+            quoted_chunk_ids=list(quoted_chunk_ids),
         )
 
     def _complete(self, messages, max_time) -> tuple[str, bool]:
