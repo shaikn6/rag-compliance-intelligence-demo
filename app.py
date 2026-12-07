@@ -150,7 +150,7 @@ with gr.Blocks(title="RAG Compliance Intelligence", theme=gr.themes.Soft()) as d
             "**Measured on this Space's own question sets** (`python -m tests.evaluate`). "
             "An answer counts as correct when it contains the expected fact after normalization. "
             "The question sets were written from the same six documents.\n\n"
-            "**Limitations:** answers cover only the six bundled sample documents (AML, GDPR, SOX, HIPAA, CCPA, PCI DSS); this is not legal advice. The language model can phrase things wrongly; numbers it writes that are not in the cited passages are flagged. Always read the cited sources.\n\n"
+            "**Limitations:** answers cover only the six bundled sample documents (AML, GDPR, SOX, HIPAA, CCPA, PCI DSS); this is not legal advice. The language model can phrase things wrongly; numbers it writes that are not in the retrieved passages are flagged (digits only). Always read the cited sources.\n\n"
             + report.readme_block()
         )
 
