@@ -232,6 +232,10 @@ The app's own threshold is not changed by this fit.
   tried on set 4. See the quote-selection table.
 - For "What is the CTR threshold?" the extractive answer leads with the red-flag list that mentions the "$10,000 CTR
   threshold" (as it did before round 3); the CTR filing rule is quoted second.
+- For "What are the data subject rights under GDPR?" the answer leads with a SECTION 5 (Privacy by Design) sentence
+  that contains the phrase "data subject rights are protected". SECTION 3 does enumerate the rights and is retrieved,
+  but its rights are split across chunk boundaries, so only cut-off sentence fragments reach the candidate pool and
+  the fragment filter drops them. A rephrasing such as "What rights do data subjects have?" cites SECTION 3 correctly.
 - "Expected section cited" reads the citation markers, which name the top-level SECTION only, so a quote from the
   wrong subsection of the right section still counts as cited.
 - The name check reads capital letters. In a question typed in Title Case it only looks at acronyms.
