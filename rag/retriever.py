@@ -78,16 +78,30 @@ def split_sentences(text: str, section: str = "") -> List[Tuple[str, str, str]]:
     return triples
 
 
+# Politeness words that are never names, acronyms or (unlike "Provide"/"List" in ADGM text)
+# capitalised defined terms; a single leading capital on one of these is not a named term, so
+# "...rights? Please explain." is no longer refused for naming a term the documents lack.
+# Kept deliberately narrow: proven to leave named_terms' vocab-checked tokens unchanged on all
+# 6,162 scored questions (in-house sets + ObliQA dev+test), so the frozen numbers do not move.
+_COMMON_CAPS = frozenset({
+    "please", "thanks", "thank", "kindly", "hello", "hi", "hey",
+})
+
+
 def named_terms(question: str) -> List[str]:
     """Words written with capitals (acronyms, names), except a capitalised first word.
-    In a Title Case question capitals mean nothing, so only acronyms count there."""
+    In a Title Case question capitals mean nothing, so only acronyms count there.
+    A leading-capital common word (e.g. "Please") is not a named term."""
     words = re.findall(r"[A-Za-z0-9][A-Za-z0-9'-]*", question)
     title_case = sum(w[0].isupper() for w in words) > len(words) / 2
-    return [
-        w
-        for i, w in enumerate(words)
-        if sum(c.isupper() for c in w) > (1 if title_case or not i else 0)
-    ]
+    out = []
+    for i, w in enumerate(words):
+        n_upper = sum(c.isupper() for c in w)
+        if n_upper > (1 if title_case or not i else 0):
+            if n_upper <= 1 and w.lower() in _COMMON_CAPS:
+                continue
+            out.append(w)
+    return out
 
 
 def _blend(dense: np.ndarray, lexical: np.ndarray) -> np.ndarray:
