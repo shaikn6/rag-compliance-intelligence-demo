@@ -33,7 +33,7 @@ SAMPLES = [
     "When must a data breach be reported to authorities?",
     "What are the GDPR rights of data subjects?",
     "What is the CTR reporting threshold?",
-    "Explain SOX section 404 requirements",
+    "What internal control over financial reporting does SOX require management to assess?",
     "What is Enhanced Due Diligence?",
     "How long must AML records be retained?",
     "Within how many days must individuals be notified of a HIPAA breach?",
@@ -62,6 +62,9 @@ def llm_checkbox_label() -> str:
 def answer(question: str, use_llm: bool):
     if not question or not question.strip():
         yield "Enter a question above.", "", ""
+        return
+    if len(question) > 600:
+        yield "Question is too long — please ask a focused question under 600 characters.", "", ""
         return
     if use_llm and not LLM.ready:
         yield (
